@@ -29,11 +29,11 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typewriterElement) {
     const roles = [
       'Machine Learning & Applied AI',
+      'Bangla NLP & Factuality Research',
       'Full Stack & Web Engineering',
+      'ESP32 IoT & Embedded Systems',
       'Algorithms & Compiler Design',
       'Disaster Relief & Security Systems',
-      'Numerical Modeling & Data Analytics',
-      'Digital Logic & Hardware Systems',
       'Content Strategy & HR Leadership'
     ];
     let roleIndex = 0;
@@ -351,7 +351,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------- 10. Scroll Slide & Pop Appear Reveal Observer ----------
   const revealTargets = document.querySelectorAll(
-    '.slide-appear-up, .slide-appear-down, .slide-appear-left, .slide-appear-right, .pop-appear, .blur-reveal, .section-header, .about-layout, .skill-category-card, .project-card, .timeline-card, .edu-card, .cert-card, .dual-column-card, .profile-card, .contact-card, .social-panel, .contact-form'
+    '.slide-appear-up, .slide-appear-down, .slide-appear-left, .slide-appear-right, .pop-appear, .blur-reveal, .section-header, .about-layout, .skill-category-card, .research-card, .project-card, .timeline-card, .edu-card, .cert-card, .dual-column-card, .profile-card, .contact-card, .social-panel, .contact-form'
   );
 
   revealTargets.forEach(el => {
@@ -810,7 +810,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------- 15. Tactile Interactive Mouse Spotlight for Cards ----------
   const spotlightCards = document.querySelectorAll(
-    '.project-card, .skill-category-card, .profile-card, .timeline-content, .cert-card, .award-box, .activity-item, .contact-card'
+    '.research-card, .project-card, .skill-category-card, .profile-card, .timeline-content, .cert-card, .award-box, .activity-item, .contact-card'
   );
 
   spotlightCards.forEach(card => {
@@ -827,5 +827,255 @@ document.addEventListener('DOMContentLoaded', () => {
       card.style.setProperty('--card-mouse-y', `-500px`);
     });
   });
+
+  // ---------- 16. Dynamic Interactive Neural Constellation & Cursor Aura Background ----------
+  const bgCanvas = document.getElementById('bgDynamicCanvas');
+  const bgCursorGlow = document.getElementById('bgCursorGlow');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (bgCanvas) {
+    const ctx = bgCanvas.getContext('2d');
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    const pointer = { x: -9999, y: -9999, active: false };
+    const glowPos = { x: width * 0.5, y: height * 0.35 };
+    let lastScrollY = window.pageYOffset || 0;
+    let scrollVelocity = 0;
+    let particles = [];
+    let pulses = [];
+    let rafId = null;
+
+    function getThemeColors() {
+      const isLight = htmlRoot.getAttribute('data-theme') === 'light';
+      return isLight
+        ? {
+            node: [217, 111, 78],
+            nodeAccent: [163, 106, 79],
+            line: [217, 111, 78],
+            pulse: [186, 84, 52],
+            nodeAlpha: 0.42,
+            lineAlpha: 0.16
+          }
+        : {
+            node: [245, 169, 127],
+            nodeAccent: [255, 213, 194],
+            line: [245, 169, 127],
+            pulse: [255, 213, 194],
+            nodeAlpha: 0.55,
+            lineAlpha: 0.18
+          };
+    }
+
+    function createParticles() {
+      const isMobile = width < 768;
+      const count = isMobile ? 28 : Math.min(68, Math.max(42, Math.floor((width * height) / 24000)));
+      particles = [];
+      for (let i = 0; i < count; i++) {
+        const depth = 0.45 + Math.random() * 0.85;
+        particles.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.36 * depth,
+          vy: (Math.random() - 0.5) * 0.36 * depth,
+          radius: (1.2 + Math.random() * 1.9) * depth,
+          depth,
+          phase: Math.random() * Math.PI * 2,
+          accent: Math.random() > 0.72
+        });
+      }
+    }
+
+    function resizeCanvas() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      bgCanvas.width = Math.floor(width * dpr);
+      bgCanvas.height = Math.floor(height * dpr);
+      bgCanvas.style.width = `${width}px`;
+      bgCanvas.style.height = `${height}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      createParticles();
+    }
+
+    resizeCanvas();
+
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(resizeCanvas, 160);
+    }, { passive: true });
+
+    window.addEventListener('pointermove', (e) => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
+      pointer.active = true;
+      if (bgCursorGlow && !bgCursorGlow.classList.contains('active')) {
+        bgCursorGlow.classList.add('active');
+      }
+    }, { passive: true });
+
+    document.addEventListener('pointerleave', () => {
+      pointer.active = false;
+      if (bgCursorGlow) bgCursorGlow.classList.remove('active');
+    });
+
+    window.addEventListener('scroll', () => {
+      const currentY = window.pageYOffset || 0;
+      const delta = currentY - lastScrollY;
+      scrollVelocity = Math.max(-18, Math.min(18, scrollVelocity + delta * 0.04));
+      lastScrollY = currentY;
+    }, { passive: true });
+
+    function drawFrame(time) {
+      ctx.clearRect(0, 0, width, height);
+      const colors = getThemeColors();
+      const connectionDist = width < 768 ? 115 : 155;
+      const pointerDist = 190;
+
+      // Smooth cursor aura glow tracking
+      if (bgCursorGlow && pointer.active && width > 768) {
+        glowPos.x += (pointer.x - glowPos.x) * 0.09;
+        glowPos.y += (pointer.y - glowPos.y) * 0.09;
+        bgCursorGlow.style.transform = `translate3d(${(glowPos.x - 280).toFixed(1)}px, ${(glowPos.y - 280).toFixed(1)}px, 0)`;
+      }
+
+      // Decay scroll velocity smoothly
+      scrollVelocity *= 0.91;
+
+      // Update & draw particles
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+
+        if (!prefersReducedMotion) {
+          p.x += p.vx;
+          p.y += p.vy - scrollVelocity * 0.14 * p.depth;
+
+          // Subtle gravitational pull toward cursor
+          if (pointer.active) {
+            const dx = pointer.x - p.x;
+            const dy = pointer.y - p.y;
+            const distSq = dx * dx + dy * dy;
+            if (distSq < pointerDist * pointerDist && distSq > 16) {
+              const dist = Math.sqrt(distSq);
+              const force = (1 - dist / pointerDist) * 0.018;
+              p.x += dx * force;
+              p.y += dy * force;
+            }
+          }
+
+          // Wrap around viewport edges cleanly
+          if (p.x < -20) p.x = width + 20;
+          if (p.x > width + 20) p.x = -20;
+          if (p.y < -20) p.y = height + 20;
+          if (p.y > height + 20) p.y = -20;
+        }
+
+        // Draw connections to neighboring nodes
+        for (let j = i + 1; j < particles.length; j++) {
+          const q = particles[j];
+          const dx = p.x - q.x;
+          const dy = p.y - q.y;
+          const dist = Math.hypot(dx, dy);
+
+          if (dist < connectionDist) {
+            let alpha = (1 - dist / connectionDist) * colors.lineAlpha;
+
+            // Boost line luminosity near cursor
+            if (pointer.active) {
+              const midX = (p.x + q.x) * 0.5;
+              const midY = (p.y + q.y) * 0.5;
+              const mDist = Math.hypot(pointer.x - midX, pointer.y - midY);
+              if (mDist < pointerDist) {
+                alpha += (1 - mDist / pointerDist) * 0.22;
+              }
+            }
+
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(q.x, q.y);
+            ctx.strokeStyle = `rgba(${colors.line[0]}, ${colors.line[1]}, ${colors.line[2]}, ${alpha.toFixed(3)})`;
+            ctx.lineWidth = 0.85;
+            ctx.stroke();
+
+            // Occasionally spawn a traveling neural signal pulse along a connection
+            if (!prefersReducedMotion && pulses.length < 7 && Math.random() < 0.00045) {
+              pulses.push({ from: p, to: q, t: 0, speed: 0.012 + Math.random() * 0.015 });
+            }
+          }
+        }
+
+        // Draw subtle cursor tether lines
+        if (pointer.active && !prefersReducedMotion) {
+          const mdx = pointer.x - p.x;
+          const mdy = pointer.y - p.y;
+          const mDist = Math.hypot(mdx, mdy);
+          if (mDist < pointerDist * 0.85) {
+            const mAlpha = (1 - mDist / (pointerDist * 0.85)) * 0.24;
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(pointer.x, pointer.y);
+            ctx.strokeStyle = `rgba(${colors.nodeAccent[0]}, ${colors.nodeAccent[1]}, ${colors.nodeAccent[2]}, ${mAlpha.toFixed(3)})`;
+            ctx.lineWidth = 0.75;
+            ctx.stroke();
+          }
+        }
+
+        // Draw luminous node with gentle breathing pulse
+        const twinkle = prefersReducedMotion ? 0.85 : 0.65 + 0.35 * Math.sin(time * 0.0018 + p.phase);
+        const rgb = p.accent ? colors.nodeAccent : colors.node;
+        const alpha = colors.nodeAlpha * twinkle;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${alpha.toFixed(3)})`;
+        ctx.fill();
+
+        if (p.accent) {
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius * 3.1, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${(alpha * 0.16).toFixed(3)})`;
+          ctx.fill();
+        }
+      }
+
+      // Update & draw traveling neural pulses
+      for (let k = pulses.length - 1; k >= 0; k--) {
+        const pulse = pulses[k];
+        pulse.t += pulse.speed;
+        if (pulse.t >= 1) {
+          pulses.splice(k, 1);
+          continue;
+        }
+        const px = pulse.from.x + (pulse.to.x - pulse.from.x) * pulse.t;
+        const py = pulse.from.y + (pulse.to.y - pulse.from.y) * pulse.t;
+        const fade = Math.sin(pulse.t * Math.PI);
+
+        ctx.beginPath();
+        ctx.arc(px, py, 2.2, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${colors.pulse[0]}, ${colors.pulse[1]}, ${colors.pulse[2]}, ${(0.85 * fade).toFixed(3)})`;
+        ctx.fill();
+      }
+
+      if (!prefersReducedMotion && !document.hidden) {
+        rafId = requestAnimationFrame(drawFrame);
+      }
+    }
+
+    if (prefersReducedMotion) {
+      drawFrame(0);
+    } else {
+      rafId = requestAnimationFrame(drawFrame);
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          if (rafId) cancelAnimationFrame(rafId);
+          rafId = null;
+        } else if (!rafId) {
+          rafId = requestAnimationFrame(drawFrame);
+        }
+      });
+    }
+  }
 
 });

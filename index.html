@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nafil Ardul Ridin | Software Developer & CSE Student</title>
-  <meta name="description" content="Portfolio of Nafil Ardul Ridin — 3rd-year CSE student at Daffodil International University (CGPA 3.735), Full Stack Developer, Systems Builder, and HR Manager.">
+  <meta name="description" content="Portfolio of Nafil Ardul Ridin — 3rd-year CSE student at Daffodil International University (CGPA 3.735), Full Stack Developer, Machine Learning, IoT & Applied AI Builder, and HR Manager.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -125,12 +125,34 @@
       <circle cx="104" cy="48" r="9" fill="#9E9E9E"/>
       <circle cx="28" cy="84" r="9" fill="#757575"/>
     </symbol>
+    <symbol id="logo-fastapi" viewBox="0 0 128 128">
+      <circle cx="64" cy="64" r="56" fill="#009688"/>
+      <path fill="#FFFFFF" d="M68 24L36 72h26l-6 32 36-48H66l2-32z"/>
+    </symbol>
+    <symbol id="logo-esp32" viewBox="0 0 128 128">
+      <rect x="26" y="26" width="76" height="76" rx="12" fill="#e07a5f" fill-opacity="0.18" stroke="#f5a97f" stroke-width="5"/>
+      <path d="M46 56c10-10 26-10 36 0" fill="none" stroke="#ffd5c2" stroke-width="5" stroke-linecap="round"/>
+      <path d="M54 66c6-6 14-6 20 0" fill="none" stroke="#f5a97f" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="64" cy="76" r="5" fill="#ffd5c2"/>
+      <line x1="12" y1="46" x2="26" y2="46" stroke="#f5a97f" stroke-width="5" stroke-linecap="round"/>
+      <line x1="12" y1="64" x2="26" y2="64" stroke="#f5a97f" stroke-width="5" stroke-linecap="round"/>
+      <line x1="12" y1="82" x2="26" y2="82" stroke="#f5a97f" stroke-width="5" stroke-linecap="round"/>
+      <line x1="102" y1="46" x2="116" y2="46" stroke="#f5a97f" stroke-width="5" stroke-linecap="round"/>
+      <line x1="102" y1="64" x2="116" y2="64" stroke="#f5a97f" stroke-width="5" stroke-linecap="round"/>
+      <line x1="102" y1="82" x2="116" y2="82" stroke="#f5a97f" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
   </svg>
+
+  <!-- Dynamic Interactive Background System -->
+  <canvas id="bgDynamicCanvas" class="bg-dynamic-canvas" aria-hidden="true"></canvas>
+  <div class="bg-cursor-glow" id="bgCursorGlow" aria-hidden="true"></div>
+  <div class="bg-mesh-grid" aria-hidden="true"></div>
 
   <!-- Ambient Glow Blobs -->
   <div class="glow-bg glow-peach" aria-hidden="true"></div>
   <div class="glow-bg glow-brown" aria-hidden="true"></div>
   <div class="glow-bg glow-warm" aria-hidden="true"></div>
+  <div class="glow-bg glow-ember" aria-hidden="true"></div>
 
   <!-- Toast Notification for Copy Actions -->
   <div class="toast-notification" id="toastNotification" role="alert" aria-live="polite">
@@ -149,6 +171,7 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#education" class="nav-link">Education</a>
         <a href="#skills" class="nav-link">Skills</a>
+        <a href="#research" class="nav-link">Research</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#certifications" class="nav-link">Certifications</a>
@@ -212,20 +235,20 @@
 
         <div class="hero-code-pill pop-appear stagger-2">
           <span class="code-pill-prompt">&gt;</span>
-          <span class="code-pill-text">Building robust software, ML/AI architectures &amp; hardware systems</span>
+          <span class="code-pill-text">Building full-stack software, applied AI/NLP &amp; ESP32 IoT systems</span>
           <span class="code-pill-status">Active</span>
         </div>
 
         <p class="hero-desc slide-appear-up stagger-3">
-          Third-year Computer Science &amp; Engineering student (ID: 242-15-705) at <strong>Daffodil International University</strong> with an average <strong>CGPA of 3.73</strong> (6th semester average: 3.735). Alongside full-stack web engineering and organizational leadership, actively expanding into <strong>Machine Learning and Applied AI architectures</strong>. Senior Content Writer &amp; HR Manager at <strong><a href="https://stratifyxglobal.com/" target="_blank" rel="noopener" class="link-hover">StratifyX.Global</a></strong>, Executive Member at <strong>DIU CPC</strong>, and builder of impactful software, compiler suites, and electronics systems.
+          Third-year Computer Science &amp; Engineering student (ID: 242-15-705) at <strong>Daffodil International University</strong> with a <strong>CGPA of 3.73</strong> across 6 semesters (6th sem. avg: 3.735). I combine full-stack web engineering and organizational leadership with hands-on work in <strong>Machine Learning, IoT, and Applied AI</strong> — including an AI-assisted flood relief system (<strong>4th place, SQAT Summit 2026</strong>), a smart irrigation system on <strong>ESP32</strong>, and a <strong>finalist research poster on Bangla NLP</strong>. Senior Content Writer &amp; HR Manager at <strong><a href="https://stratifyxglobal.com/" target="_blank" rel="noopener" class="link-hover">StratifyX.Global</a></strong> and Executive Member at <strong>DIU CPC</strong>.
         </p>
 
         <div class="hero-buttons slide-appear-up stagger-4">
           <a href="#projects" class="btn btn-primary pop-hover">
-            Explore Projects (13)
+            Explore Projects (14)
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
-          <a href="https://drive.google.com/drive/folders/12HffdqHBWT79N7mWGYnCVafn86gad06m?usp=sharing" target="_blank" rel="noopener" class="btn btn-secondary pop-hover">
+          <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener" class="btn btn-secondary pop-hover">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
             Certificates Drive
           </a>
@@ -283,7 +306,7 @@
           <div class="floating-badge badge-bottom-left pop-appear stagger-3">
             <span class="badge-icon">💻</span>
             <div>
-              <span class="badge-num">13+</span>
+              <span class="badge-num">14+</span>
               <span class="badge-sub">Projects Built</span>
             </div>
           </div>
@@ -393,6 +416,14 @@
               <span>Machine Learning &amp; AI</span>
             </div>
             <div class="tech-marquee-item">
+              <svg class="tech-logo-svg"><use href="#logo-fastapi"></use></svg>
+              <span>FastAPI &amp; REST APIs</span>
+            </div>
+            <div class="tech-marquee-item">
+              <svg class="tech-logo-svg"><use href="#logo-esp32"></use></svg>
+              <span>ESP32 &amp; IoT</span>
+            </div>
+            <div class="tech-marquee-item">
               <svg class="tech-logo-svg"><use href="#logo-jupyter"></use></svg>
               <span>Jupyter Notebook</span>
             </div>
@@ -468,6 +499,14 @@
               <span>Machine Learning &amp; AI</span>
             </div>
             <div class="tech-marquee-item">
+              <svg class="tech-logo-svg"><use href="#logo-fastapi"></use></svg>
+              <span>FastAPI &amp; REST APIs</span>
+            </div>
+            <div class="tech-marquee-item">
+              <svg class="tech-logo-svg"><use href="#logo-esp32"></use></svg>
+              <span>ESP32 &amp; IoT</span>
+            </div>
+            <div class="tech-marquee-item">
               <svg class="tech-logo-svg"><use href="#logo-jupyter"></use></svg>
               <span>Jupyter Notebook</span>
             </div>
@@ -490,17 +529,17 @@
       <div class="about-layout">
         <div class="about-bio-col slide-appear-left">
           <p class="lead-paragraph">
-            I am a third-year Computer Science and Engineering student (ID: 242-15-705) with an average CGPA of <strong>3.73</strong>, having completed 6 semesters at <strong>Daffodil International University</strong> (maintaining a <strong>3.735</strong> 6th semester average). Alongside full-stack web engineering and organizational leadership, I am actively expanding into <strong>Machine Learning and Applied AI architectures</strong>. I completed my SSC and HSC at <strong>Birshrestha Noor Mohammed Public College</strong>, securing a <strong>GPA of 5.00 in both</strong>. I am seeking opportunities to gain real-world industry experience and contribute impactful engineering solutions.
+            I am a third-year Computer Science and Engineering student (ID: 242-15-705) with a CGPA of <strong>3.73</strong> across 6 semesters at <strong>Daffodil International University</strong> (maintaining a <strong>3.735</strong> 6th semester average). I combine full-stack web engineering and organizational leadership with hands-on work in <strong>Machine Learning, IoT, and Applied AI</strong> — including an AI-assisted flood relief system (<strong>4th place, SQAT Summit 2026</strong>), a smart irrigation system on <strong>ESP32</strong>, and a <strong>finalist research poster on Bangla NLP</strong>. I completed my SSC and HSC at <strong>Birshrestha Noor Mohammed Public College</strong>, securing a <strong>GPA of 5.00 in both</strong>. I am seeking opportunities to gain real-world industry experience and contribute impactful engineering solutions.
           </p>
           <p>
             Beyond coursework, I bridge software and leadership: serving as <strong>Senior Content Writer &amp; HR Manager</strong> at <strong><a href="https://stratifyxglobal.com/" target="_blank" rel="noopener" class="link-hover">StratifyX.Global</a></strong>, where I lead communications, talent recruitment, and operations; and as an active <strong>Executive Member</strong> of the Competitive Programming Club (CPC), orchestrating massive collegiate coding contests.
           </p>
           <p>
-            From low-level parser theory with Flex &amp; Bison and Bangla Levenshtein algorithm integrations to full-stack e-commerce platforms, machine learning models, and breadboard sequential logic circuits, I love tackling challenging technical domains end-to-end.
+            From Bangla NLP factuality evaluation and FastAPI/LightGBM ML backends to low-level parser theory with Flex &amp; Bison, ESP32 smart irrigation firmware, and full-stack platforms, I love tackling challenging technical domains end-to-end.
           </p>
 
           <div class="about-action-strip">
-            <a href="https://drive.google.com/drive/folders/12HffdqHBWT79N7mWGYnCVafn86gad06m?usp=sharing" target="_blank" rel="noopener" class="btn btn-secondary pop-hover">
+            <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener" class="btn btn-secondary pop-hover">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               View Verified Certificates Drive
             </a>
@@ -723,6 +762,8 @@
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-javascript"></use></svg> JavaScript (ES6+)</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-html5"></use></svg> HTML5 &amp; CSS3</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-database"></use></svg> Full-Stack Architecture</span>
+            <span class="skill-pill"><svg class="pill-logo"><use href="#logo-fastapi"></use></svg> FastAPI</span>
+            <span class="skill-pill">🔗 REST APIs</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-streamlit"></use></svg> Streamlit</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-java"></use></svg> JavaFX</span>
             <span class="skill-pill">🎨 UI/UX Design</span>
@@ -740,6 +781,7 @@
           </div>
           <div class="pill-group">
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-ml"></use></svg> Machine Learning (NumPy, Pandas, Scikit-Learn/PyTorch)</span>
+            <span class="skill-pill">🗣️ NLP Evaluation Basics</span>
             <span class="skill-pill">📊 Data Structures</span>
             <span class="skill-pill">⚡ Algorithms</span>
             <span class="skill-pill">🧱 Object-Oriented Programming (OOP)</span>
@@ -761,6 +803,7 @@
             </div>
           </div>
           <div class="pill-group">
+            <span class="skill-pill"><svg class="pill-logo"><use href="#logo-esp32"></use></svg> ESP32 / IoT</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-circuit"></use></svg> Circuit Design</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-circuit"></use></svg> Digital Logic Gates</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-circuit"></use></svg> Sequential Circuits</span>
@@ -788,6 +831,7 @@
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-jupyter"></use></svg> Jupyter Notebook</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-linux"></use></svg> Linux Shell</span>
             <span class="skill-pill">📈 Plotly &amp; pywebview</span>
+            <span class="skill-pill">✍️ Technical Writing &amp; Documentation</span>
             <span class="skill-pill">👔 Human Resources (HR) Basics</span>
             <span class="skill-pill">👥 Team Leadership &amp; Negotiation</span>
             <span class="skill-pill">🎙️ Public Communication &amp; Mentoring</span>
@@ -799,17 +843,69 @@
       </div>
     </section>
 
+    <!-- Research Section -->
+    <section id="research" class="section">
+      <div class="section-header slide-appear-up">
+        <span class="section-tag">Academic Research</span>
+        <h2 class="section-heading">Research &amp; Publications</h2>
+        <p class="section-subtext">Empirical investigations in Bangla Natural Language Processing, LLM evaluation, and factuality verification.</p>
+      </div>
+
+      <div class="research-grid">
+        <article class="research-card pop-appear pop-hover">
+          <div class="research-top-meta">
+            <span class="research-status-badge">Final Round • Research Poster Competition 2026</span>
+            <span class="research-year">2026</span>
+          </div>
+
+          <h3 class="research-title">Factuality-Aware Bangla News Headline Generation</h3>
+          <div class="research-venue">
+            Department of CSE, Daffodil International University &middot; Co-authors: <strong>Gulam Sakaria</strong>, <strong>MD. Ashraful Islam</strong>
+          </div>
+
+          <div class="research-metrics-row">
+            <div class="research-metric">
+              <span class="metric-val">6,479</span>
+              <span class="metric-label">Article–Headline Pairs (624 Test)</span>
+            </div>
+            <div class="research-metric">
+              <span class="metric-val">0.96 / 0.99</span>
+              <span class="metric-label">Factuality Scorer AUC (Swapped / Wrong)</span>
+            </div>
+            <div class="research-metric">
+              <span class="metric-val">33.1 vs 22.8</span>
+              <span class="metric-label">ROUGE-L (BanglaT5 vs Zero-Shot)</span>
+            </div>
+          </div>
+
+          <ul class="research-bullet-list">
+            <li>Co-authored a comparative study of a fine-tuned transformer (<strong>BanglaT5</strong>), a <strong>QLoRA-tuned LLM</strong>, and a zero-shot LLM (<strong>Qwen3-8B</strong>) for Bangla headline generation, evaluated on a shared test set of 624 articles drawn from 6,479 article–headline pairs.</li>
+            <li>Designed a <strong>three-signal factuality scorer</strong> (rule-based number/word check, NLI, and QA) to flag headlines stating facts absent from the source article; in a sanity test with injected errors, it separated swapped numbers (<strong>AUC 0.96</strong>) and wrong articles (<strong>AUC 0.99</strong>).</li>
+            <li>Early finding: surface overlap metrics (ROUGE-L 33.1 for BanglaT5 vs 22.8 zero-shot) and factuality scores rank systems differently. Human evaluation and the QLoRA model are in progress.</li>
+          </ul>
+
+          <div class="project-tags">
+            <span>Bangla NLP</span>
+            <span>BanglaT5</span>
+            <span>Qwen3-8B</span>
+            <span>QLoRA</span>
+            <span>Factuality Scoring (NLI / QA)</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- Projects Section -->
     <section id="projects" class="section">
       <div class="section-header slide-appear-up">
         <span class="section-tag">Featured Work</span>
         <h2 class="section-heading">Projects &amp; Prototypes</h2>
-        <p class="section-subtext">Explore software systems, web applications, algorithms, and hardware implementations.</p>
+        <p class="section-subtext">Explore software systems, web applications, applied AI/ML backends, algorithms, and hardware/IoT implementations.</p>
       </div>
 
       <!-- Category Filter Tabs -->
       <div class="project-filters slide-appear-up stagger-1" id="projectFilters" role="tablist">
-        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (13)</button>
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (14)</button>
         <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Full-Stack &amp; Web</button>
         <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Algorithms</button>
         <button class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">Hardware &amp; IoT</button>
@@ -817,6 +913,64 @@
 
       <!-- Projects Grid -->
       <div class="projects-grid" id="projectsGrid">
+
+        <!-- Featured Project 1: RelieFX -->
+        <article class="project-card pop-appear pop-hover" data-category="systems">
+          <div class="project-badge">4th Place SQAT Summit • AI &amp; Systems • 2026</div>
+          <div class="project-main">
+            <div class="project-org"><a href="https://stratifyxglobal.com/" target="_blank" rel="noopener" class="link-hover">StratifyX.Global ↗</a> / Daffodil International University</div>
+            <h3 class="project-title">RelieFX – AI-Enhanced Flood Relief Distribution System</h3>
+            <p class="project-description">
+              Privacy-focused disaster relief tracker (PHP &amp; MySQL) featuring SHA-256 NID hashing, database triggers, stored procedures, row-level locking (FOR UPDATE) for 7-day multi-NGO duplicate prevention, and a custom multi-byte Levenshtein algorithm (mb_levenshtein) for Bangla fuzzy matching. Integrated with a team-built FastAPI AI layer combining a fine-tuned BanglaBERT SOS classifier, LightGBM flood forecasting, and zero-login GPS SOS triage — placed 4th at SQAT Summit 2026.
+            </p>
+            <div class="project-tags">
+              <span>PHP &amp; MySQL</span>
+              <span>BanglaBERT</span>
+              <span>LightGBM</span>
+              <span>FastAPI</span>
+              <span>Bangla Fuzzy Match</span>
+            </div>
+          </div>
+          <div class="project-footer project-footer-dual">
+            <a href="https://reliefx.stratifyxglobal.com" target="_blank" rel="noopener" class="project-action-link project-live-link">
+              <span>Live Demo</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a href="https://github.com/nafilridin18/relife_system" target="_blank" rel="noopener" class="project-action-link">
+              <span>GitHub</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Featured Project 2: AquaSense AI -->
+        <article class="project-card pop-appear pop-hover" data-category="hardware">
+          <div class="project-badge">IoT &amp; Applied AI • 2026</div>
+          <div class="project-main">
+            <div class="project-org">Microprocessor Course Project, DIU &middot; Team of 6</div>
+            <h3 class="project-title">AquaSense AI – Smart Irrigation with ESP32</h3>
+            <p class="project-description">
+              End-to-end smart irrigation platform: ESP32 firmware with a soil-moisture sensor polls a cloud API every few seconds while enforcing hardware safety lockouts locally (30% on, 60% off, 60s max run, 2 min lock-out). The FastAPI backend combines rule-based logic, Open-Meteo weather data, and two ML models (decision tree + LightGBM moisture forecast), deployed with Neon Postgres, Render, a live dashboard, model cards, and a pytest suite.
+            </p>
+            <div class="project-tags">
+              <span>ESP32 / IoT</span>
+              <span>FastAPI</span>
+              <span>LightGBM</span>
+              <span>Neon Postgres</span>
+              <span>pytest</span>
+            </div>
+          </div>
+          <div class="project-footer project-footer-dual">
+            <a href="https://aquasense-ai.stratifyxglobal.com" target="_blank" rel="noopener" class="project-action-link project-live-link">
+              <span>Live Dashboard</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a href="https://github.com/nafilridin18/AquaSense" target="_blank" rel="noopener" class="project-action-link">
+              <span>GitHub</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
 
         <!-- Project 1: Tender Document Package Builder -->
         <article class="project-card pop-appear pop-hover" data-category="web">
@@ -933,30 +1087,6 @@
           </div>
           <div class="project-footer">
             <a href="https://github.com/nafilridin18/Shuvrota-e-commerce" target="_blank" rel="noopener" class="project-action-link">
-              <span>View Repository</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- Project 5: RelieFX -->
-        <article class="project-card pop-appear pop-hover" data-category="systems">
-          <div class="project-badge">Disaster Relief &amp; Security • 2026</div>
-          <div class="project-main">
-            <div class="project-org">Daffodil International University</div>
-            <h3 class="project-title">RelieFX (Disaster Relief Tracker)</h3>
-            <p class="project-description">
-              Privacy-preserving disaster aid distribution tracker implementing SHA-256 National ID hashing and row-level locking (FOR UPDATE) to enforce multi-NGO 7-day duplicate prevention. Engineered custom multi-byte Levenshtein distance (mb_levenshtein) in PHP to detect near-duplicate Bangla beneficiary registrations.
-            </p>
-            <div class="project-tags">
-              <span>PHP &amp; MySQL</span>
-              <span>Bangla Fuzzy Match</span>
-              <span>SHA-256 Hashing</span>
-              <span>Concurrency Lock</span>
-            </div>
-          </div>
-          <div class="project-footer">
-            <a href="https://github.com/nafilridin18/relife_system" target="_blank" rel="noopener" class="project-action-link">
               <span>View Repository</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -1219,7 +1349,7 @@
         <button class="act-filter-btn active" data-act-filter="all" role="tab" aria-selected="true">
           <span class="tab-icon">🌟</span>
           <span>All Accolades</span>
-          <span class="filter-count">7</span>
+          <span class="filter-count">10</span>
         </button>
         <button class="act-filter-btn" data-act-filter="leadership" role="tab" aria-selected="false">
           <span class="tab-icon">🤝</span>
@@ -1229,7 +1359,7 @@
         <button class="act-filter-btn" data-act-filter="awards" role="tab" aria-selected="false">
           <span class="tab-icon">🏆</span>
           <span>Honors &amp; Awards</span>
-          <span class="filter-count">2</span>
+          <span class="filter-count">5</span>
         </button>
         <button class="act-filter-btn" data-act-filter="volunteering" role="tab" aria-selected="false">
           <span class="tab-icon">⚡</span>
@@ -1339,6 +1469,32 @@
           </h3>
           <div class="awards-stack">
             <div class="award-box featured-award" data-category="awards">
+              <div class="award-badge-icon">🏅</div>
+              <div class="award-body">
+                <div class="award-head-row">
+                  <span class="award-year">2026</span>
+                  <span class="award-rank-pill">4th Place • SQAT Summit 2026</span>
+                </div>
+                <h4 class="award-title">4th Place, SQAT Summit 2026 Project Showcasing</h4>
+                <div class="award-org">Department of Software Engineering, Daffodil International University</div>
+                <p>Secured <strong>4th place</strong> with <strong>RelieFX</strong> (AI-Assisted Smart Flood Relief Distribution &amp; Quality Assurance System) representing StratifyX Global.</p>
+              </div>
+            </div>
+
+            <div class="award-box featured-award" data-category="awards">
+              <div class="award-badge-icon">🔬</div>
+              <div class="award-body">
+                <div class="award-head-row">
+                  <span class="award-year">2026</span>
+                  <span class="award-rank-pill">Finalist • Bangla NLP Research</span>
+                </div>
+                <h4 class="award-title">Finalist, Research Poster Competition 2026</h4>
+                <div class="award-org">Daffodil AI Club / Department of CSE, Daffodil International University</div>
+                <p>Reached the <strong>final round</strong> with the research poster on <em>"Factuality-Aware Bangla News Headline Generation."</em></p>
+              </div>
+            </div>
+
+            <div class="award-box featured-award" data-category="awards">
               <div class="award-badge-icon">🏆</div>
               <div class="award-body">
                 <div class="award-head-row">
@@ -1380,7 +1536,7 @@
             <div class="drive-cta-box" id="verifiedDocsBox">
               <h4>Official Verification Documents</h4>
               <p>All competition credentials, certificates, and academic records are organized in my verified Google Drive portfolio folder.</p>
-              <a href="https://drive.google.com/drive/folders/12HffdqHBWT79N7mWGYnCVafn86gad06m?usp=sharing" target="_blank" rel="noopener" class="btn btn-primary full-width-btn">
+              <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener" class="btn btn-primary full-width-btn">
                 Open Verified Certificates Drive ↗
               </a>
             </div>
@@ -1398,25 +1554,47 @@
       </div>
 
       <div class="certifications-grid">
-        <!-- 1: Vibe Coding Competition -->
+        <!-- 1: SQAT Summit 2026 -->
         <div class="cert-card pop-appear pop-hover stagger-1">
+          <div class="cert-icon">🏅</div>
+          <div class="cert-meta">
+            <span class="cert-year">2026</span>
+            <h3 class="cert-title">SQAT Summit 2026 – Project Showcasing (4th Place)</h3>
+            <p class="cert-issuer">Department of Software Engineering, Daffodil International University</p>
+            <p class="cert-desc">Certificate for securing <strong>4th place</strong> with RelieFX: AI-Assisted Smart Flood Relief Distribution &amp; Quality Assurance System, representing StratifyX Global.</p>
+          </div>
+        </div>
+
+        <!-- 2: Research Poster Competition 2026 -->
+        <div class="cert-card pop-appear pop-hover stagger-2">
+          <div class="cert-icon">🔬</div>
+          <div class="cert-meta">
+            <span class="cert-year">2026</span>
+            <h3 class="cert-title">Research Poster Competition 2026 – Final Round</h3>
+            <p class="cert-issuer">Daffodil AI Club / Department of CSE, Daffodil International University</p>
+            <p class="cert-desc">Certificate for reaching the final poster presentation (15 November 2026) with <em>"Factuality-Aware Bangla News Headline Generation."</em></p>
+          </div>
+        </div>
+
+        <!-- 3: CodeAlpha Internship -->
+        <div class="cert-card pop-appear pop-hover stagger-3">
+          <div class="cert-icon">💻</div>
+          <div class="cert-meta">
+            <span class="cert-year">2026</span>
+            <h3 class="cert-title">Full Stack Development Intern (Virtual)</h3>
+            <p class="cert-issuer">CodeAlpha</p>
+            <p class="cert-desc">Awarded Certificate of Completion and Letter of Recommendation for designing and deploying full-stack web applications, including an e-commerce platform and a social media network.</p>
+          </div>
+        </div>
+
+        <!-- 4: Vibe Coding Competition -->
+        <div class="cert-card pop-appear pop-hover stagger-4">
           <div class="cert-icon">🏆</div>
           <div class="cert-meta">
             <span class="cert-year">2026</span>
             <h3 class="cert-title">Vibe Coding Competition – AI Dev Fest 2026</h3>
             <p class="cert-issuer">DIU Computer Programming Club (DIU CPC), Daffodil International University</p>
             <p class="cert-desc">Received a Certificate of Appreciation for participating in the Vibe Coding Competition at AI Dev Fest 2026 and achieved <strong>80th rank</strong>.</p>
-          </div>
-        </div>
-
-        <!-- 2: CodeAlpha Internship -->
-        <div class="cert-card pop-appear pop-hover stagger-2">
-          <div class="cert-icon">💻</div>
-          <div class="cert-meta">
-            <span class="cert-year">2025</span>
-            <h3 class="cert-title">Full Stack Development Intern (Virtual)</h3>
-            <p class="cert-issuer">CodeAlpha</p>
-            <p class="cert-desc">Awarded Certificate of Completion and Letter of Recommendation for designing and deploying full-stack web applications, including an e-commerce platform and a social media network.</p>
           </div>
         </div>
 
@@ -1521,7 +1699,7 @@
       </div>
 
       <div class="cert-bottom-action slide-appear-up">
-        <a href="https://drive.google.com/drive/folders/12HffdqHBWT79N7mWGYnCVafn86gad06m?usp=sharing" target="_blank" rel="noopener" class="btn btn-secondary drive-button pop-hover">
+        <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener" class="btn btn-secondary drive-button pop-hover">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
           Open Complete Certificate Google Drive Folder
         </a>
@@ -1672,9 +1850,10 @@
       <div class="footer-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="https://drive.google.com/drive/folders/12HffdqHBWT79N7mWGYnCVafn86gad06m?usp=sharing" target="_blank" rel="noopener">Certificates</a>
+        <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener">Certificates</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
