@@ -1,13 +1,10 @@
-<!-- Animated Wave Header Banner -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0a09,55:4a2818,100:e07a5f&height=210&section=header&text=Nafil%20Ardul%20Ridin&fontSize=46&fontColor=fcfbf9&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20Applied%20AI%20%26%20Bangla%20NLP%20%E2%80%A2%20ESP32%20IoT%20%E2%80%A2%20CSE%20%40%20DIU&descSize=16&descAlignY=62&descColor=ffd5c2&animation=twinkling" alt="Nafil Ardul Ridin Header Banner" />
-</div>
-
 <div align="center">
 
-<!-- Dynamic Typing Subtitle -->
+# 👋 Hi, I'm Nafil Ardul Ridin
+
+<!-- Dynamic Typing Subtitle (wide canvas + concise lines so nothing clips) -->
 <a href="https://nafilridin18.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1100&color=F5A97F&center=true&vCenter=true&multiline=false&width=680&height=44&lines=3rd-Year+CSE+Undergrad+%40+DIU+%E2%80%A2+CGPA+3.73+(6th+Sem+Avg+3.735);4th+Place+SQAT+Summit+2026+%E2%80%A2+AI+Flood+Relief+System+(RelieFX);Finalist+Research+Poster+2026+%E2%80%A2+Factuality-Aware+Bangla+NLP;ESP32+Smart+Irrigation+IoT+%E2%80%A2+FastAPI+%2B+LightGBM+%2B+Neon+Postgres;Senior+Content+Writer+%26+HR+Manager+%40+StratifyX.Global" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1100&color=F5A97F&center=true&vCenter=true&width=760&height=46&lines=3rd-Year+CSE+Undergrad+%40+DIU+(CGPA+3.73);Full-Stack+Web+%26+FastAPI+Engineer;4th+Place+SQAT+Summit+2026+(RelieFX);Finalist+Research+Poster+2026+(Bangla+NLP);ESP32+Smart+Irrigation+%26+Applied+AI;Senior+Content+Writer+%26+HR+Manager" alt="Typing SVG" />
 </a>
 
 <!-- Primary Action Dock -->
@@ -29,12 +26,12 @@
 <!-- Live Metrics & Accolade Strip -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nafilridin18&label=Profile%20Views&color=e07a5f&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/DIU_CGPA-3.73%20%2F%204.00-22c55e?style=flat-square" alt="CGPA 3.73" />
+  <img src="https://img.shields.io/badge/DIU_CGPA-3.73-22c55e?style=flat-square" alt="CGPA 3.73" />
   <img src="https://img.shields.io/badge/SQAT_Summit_2026-4th_Place-e07a5f?style=flat-square" alt="4th Place SQAT Summit 2026" />
   <img src="https://img.shields.io/badge/Research_Poster_2026-Finalist-ec4899?style=flat-square" alt="Research Poster Finalist" />
-  <img src="https://img.shields.io/badge/IELTS-6.5_Band-3b82f6?style=flat-square" alt="IELTS 6.5" />
+  <img src="https://img.shields.io/badge/IELTS-Band_6.5-3b82f6?style=flat-square" alt="IELTS 6.5" />
   <img src="https://img.shields.io/badge/SSC_%26_HSC-GPA_5.00-eab308?style=flat-square" alt="GPA 5.00" />
-  <img src="https://img.shields.io/badge/Unlock_The_Algorithm-Top_80_%2F_2000%2B-a855f7?style=flat-square" alt="Top 80" />
+  <img src="https://img.shields.io/badge/Unlock_The_Algorithm-Top_80-a855f7?style=flat-square" alt="Top 80" />
 </p>
 
 </div>
@@ -89,10 +86,10 @@ I bridge **full-stack web engineering** and **organizational leadership** with h
 **Co-authors:** Gulam Sakaria, MD. Ashraful Islam
 
 <p>
-  <img src="https://img.shields.io/badge/Dataset-6%2C479_Pairs_(624_Test)-e07a5f?style=flat-square" />
-  <img src="https://img.shields.io/badge/Factuality_AUC-0.96_Swapped_%7C_0.99_Wrong-22c55e?style=flat-square" />
-  <img src="https://img.shields.io/badge/ROUGE--L-33.1_BanglaT5_vs_22.8_Zero--Shot-3b82f6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Models-BanglaT5_%E2%80%A2_QLoRA_%E2%80%A2_Qwen3--8B-a855f7?style=flat-square" />
+  <img src="https://img.shields.io/badge/Dataset-6479_Pairs-e07a5f?style=flat-square" alt="Dataset" />
+  <img src="https://img.shields.io/badge/Factuality_AUC-0.96_to_0.99-22c55e?style=flat-square" alt="Factuality AUC" />
+  <img src="https://img.shields.io/badge/ROUGE--L-33.1_vs_22.8-3b82f6?style=flat-square" alt="ROUGE-L" />
+  <img src="https://img.shields.io/badge/Models-BanglaT5_QLoRA_Qwen3--8B-a855f7?style=flat-square" alt="Models" />
 </p>
 
 - Comparative study of fine-tuned **BanglaT5**, **QLoRA-tuned LLM**, and zero-shot **Qwen3-8B** for Bangla headline generation.
@@ -330,9 +327,8 @@ I bridge **full-stack web engineering** and **organizational leadership** with h
 
 📍 **Dhanmondi, Dhaka-1209, Bangladesh** &nbsp;•&nbsp; 📞 **`+880 1742541999`**
 
-</div>
+<br>
 
-<!-- Animated Wave Footer -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e07a5f,50:4a2818,100:0c0a09&height=110&section=footer&text=Thanks%20for%20visiting!%20Let's%20build%20something%20impactful%20%F0%9F%9A%80&fontSize=17&fontColor=ffd5c2&fontAlignY=72" alt="Footer Banner" />
+**⭐ Thanks for visiting my profile! Let's collaborate and build something impactful together 🚀**
+
 </div>
