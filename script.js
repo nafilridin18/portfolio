@@ -351,7 +351,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------- 10. Scroll Slide & Pop Appear Reveal Observer ----------
   const revealTargets = document.querySelectorAll(
-    '.slide-appear-up, .slide-appear-down, .slide-appear-left, .slide-appear-right, .pop-appear, .blur-reveal, .section-header, .about-layout, .skill-category-card, .research-card, .project-card, .timeline-card, .edu-card, .cert-card, .dual-column-card, .profile-card, .contact-card, .social-panel, .contact-form'
+    '.slide-appear-up, .slide-appear-down, .slide-appear-left, .slide-appear-right, .pop-appear, .blur-reveal, .section-header, .section-kicker, .section-header-editorial, .about-layout, .skill-category-card, .research-card, .project-card, .pj-item, .career-row, .lang-ring-card, .timeline-card, .edu-card, .cert-card, .dual-column-card, .profile-card, .contact-card, .social-panel, .contact-form'
   );
 
   revealTargets.forEach(el => {
@@ -810,7 +810,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------- 15. Tactile Interactive Mouse Spotlight for Cards ----------
   const spotlightCards = document.querySelectorAll(
-    '.research-card, .project-card, .skill-category-card, .profile-card, .timeline-content, .cert-card, .award-box, .activity-item, .contact-card'
+    '.research-card, .project-card, .skill-category-card, .profile-card, .career-row, .lang-ring-card, .timeline-content, .cert-card, .award-box, .activity-item, .contact-card'
   );
 
   spotlightCards.forEach(card => {
@@ -1076,6 +1076,168 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     }
+  }
+
+  // ---------- 17. Cinematic Hero Text-Scramble (HELLO, WORLD! -> NAFIL ARDUL RIDIN) ----------
+  const heroNameEl = document.getElementById('heroName');
+  const heroNameText = document.getElementById('heroNameText');
+
+  if (heroNameEl && heroNameText && !prefersReducedMotion) {
+    const startStr = heroNameEl.getAttribute('data-start') || 'HELLO, WORLD!';
+    const endStr = heroNameEl.getAttribute('data-end') || 'NAFIL ARDUL RIDIN';
+    const glyphPool = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#@%&*+';
+
+    heroNameText.textContent = startStr;
+
+    setTimeout(() => {
+      const totalSteps = 28;
+      let step = 0;
+
+      const scrambleInterval = setInterval(() => {
+        step++;
+        const progress = step / totalSteps;
+        const resolvedCount = Math.floor(progress * endStr.length);
+        let output = '';
+
+        for (let i = 0; i < endStr.length; i++) {
+          if (endStr[i] === ' ') {
+            output += ' ';
+          } else if (i < resolvedCount) {
+            output += endStr[i];
+          } else {
+            output += glyphPool[Math.floor(Math.random() * glyphPool.length)];
+          }
+        }
+
+        heroNameText.textContent = output;
+
+        if (step >= totalSteps) {
+          clearInterval(scrambleInterval);
+          heroNameText.textContent = endStr;
+        }
+      }, 38);
+    }, 520);
+  }
+
+  // ---------- 18. Animated Count-Up Metrics ([data-count]) ----------
+  const countEls = document.querySelectorAll('[data-count]');
+  if (countEls.length > 0) {
+    const animateCount = (el) => {
+      const target = parseInt(el.getAttribute('data-count'), 10);
+      if (isNaN(target)) return;
+      if (prefersReducedMotion) {
+        el.textContent = target.toLocaleString();
+        return;
+      }
+      const duration = 1200;
+      const startTime = performance.now();
+      const tick = (now) => {
+        const t = Math.min(1, (now - startTime) / duration);
+        const eased = 1 - Math.pow(1 - t, 3);
+        el.textContent = Math.round(target * eased).toLocaleString();
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+
+    const countObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          animateCount(entry.target);
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.35 });
+
+    countEls.forEach((el) => countObserver.observe(el));
+  }
+
+  // ---------- 19. Scroll-Lit Word-by-Word About Bio ----------
+  const aboutTextEl = document.getElementById('aboutText');
+  if (aboutTextEl) {
+    const words = Array.from(aboutTextEl.querySelectorAll('.word'));
+    const updateScrollLitWords = () => {
+      if (prefersReducedMotion) {
+        words.forEach((w) => w.classList.add('lit'));
+        return;
+      }
+      const rect = aboutTextEl.getBoundingClientRect();
+      const viewH = window.innerHeight || document.documentElement.clientHeight;
+      const startY = viewH * 0.88;
+      const endY = viewH * 0.28;
+      const rawProgress = (startY - rect.top) / (startY - endY + rect.height * 0.45);
+      const progress = Math.max(0.12, Math.min(1, rawProgress));
+      const litCount = Math.ceil(progress * words.length);
+
+      words.forEach((w, idx) => {
+        if (idx < litCount) w.classList.add('lit');
+        else w.classList.remove('lit');
+      });
+    };
+
+    let litTicking = false;
+    window.addEventListener('scroll', () => {
+      if (!litTicking) {
+        requestAnimationFrame(() => {
+          updateScrollLitWords();
+          litTicking = false;
+        });
+        litTicking = true;
+      }
+    }, { passive: true });
+    updateScrollLitWords();
+  }
+
+  // ---------- 20. Animated SVG Language Proficiency Rings ----------
+  const langCards = document.querySelectorAll('.lang-ring-card');
+  if (langCards.length > 0) {
+    const ringCircumferenceLang = 2 * Math.PI * 50; // ~314.16
+    const langObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const card = entry.target;
+        const pct = parseInt(card.getAttribute('data-percent') || '0', 10);
+        const fillCircle = card.querySelector('.ring-fill');
+        const pctNum = card.querySelector('.lang-pct-num');
+
+        if (fillCircle) {
+          const offset = ringCircumferenceLang * (1 - pct / 100);
+          fillCircle.style.strokeDashoffset = `${offset.toFixed(2)}`;
+        }
+        if (pctNum) {
+          if (prefersReducedMotion) {
+            pctNum.textContent = pct;
+          } else {
+            const start = performance.now();
+            const stepPct = (now) => {
+              const t = Math.min(1, (now - start) / 1100);
+              pctNum.textContent = Math.round(pct * (1 - Math.pow(1 - t, 3)));
+              if (t < 1) requestAnimationFrame(stepPct);
+            };
+            requestAnimationFrame(stepPct);
+          }
+        }
+        obs.unobserve(card);
+      });
+    }, { threshold: 0.35 });
+
+    langCards.forEach((card) => langObserver.observe(card));
+  }
+
+  // ---------- 21. Subtle 3D Tilt Hover on Editorial Cards ----------
+  if (!prefersReducedMotion && window.matchMedia('(pointer: fine)').matches) {
+    document.querySelectorAll('.tilt-card').forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(900px) rotateX(${(-y * 5.5).toFixed(2)}deg) rotateY(${(x * 5.5).toFixed(2)}deg) translateY(-4px)`;
+      }, { passive: true });
+
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
   }
 
 });
