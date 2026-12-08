@@ -5015,7 +5015,7 @@ a.channel-val:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 26%;
+  object-position: center 14%;
   transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
