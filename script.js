@@ -810,7 +810,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------- 15. Tactile Interactive Mouse Spotlight for Cards ----------
   const spotlightCards = document.querySelectorAll(
-    '.research-card, .project-card, .skill-category-card, .profile-card, .career-row, .lang-ring-card, .timeline-content, .cert-card, .award-box, .activity-item, .contact-card'
+    '.research-card, .pj-flagship-card, .project-card, .skill-category-card, .profile-card, .career-row, .lang-ring-card, .timeline-content, .cert-card, .award-box, .activity-item, .contact-card'
   );
 
   spotlightCards.forEach(card => {
@@ -1078,45 +1078,52 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // ---------- 17. Cinematic Hero Text-Scramble (HELLO, WORLD! -> NAFIL ARDUL RIDIN) ----------
+  // ---------- 17. Cinematic Hero Choreography (HELLO, WORLD! -> NAFIL ARDUL RIDIN -> Rising Portrait) ----------
+  const heroSection = document.querySelector('.hero');
   const heroNameEl = document.getElementById('heroName');
   const heroNameText = document.getElementById('heroNameText');
 
-  if (heroNameEl && heroNameText && !prefersReducedMotion) {
+  if (heroSection && heroNameEl && heroNameText) {
     const startStr = heroNameEl.getAttribute('data-start') || 'HELLO, WORLD!';
     const endStr = heroNameEl.getAttribute('data-end') || 'NAFIL ARDUL RIDIN';
-    const glyphPool = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#@%&*+';
+    const shouldAnimate = htmlRoot.classList.contains('hero-anim') && !prefersReducedMotion;
 
-    heroNameText.textContent = startStr;
+    if (!shouldAnimate) {
+      heroNameText.textContent = endStr;
+      heroSection.classList.add('is-play');
+    } else {
+      heroNameText.textContent = startStr;
+      const len = Math.max(startStr.length, endStr.length);
 
-    setTimeout(() => {
-      const totalSteps = 28;
-      let step = 0;
-
-      const scrambleInterval = setInterval(() => {
-        step++;
-        const progress = step / totalSteps;
-        const resolvedCount = Math.floor(progress * endStr.length);
-        let output = '';
-
-        for (let i = 0; i < endStr.length; i++) {
-          if (endStr[i] === ' ') {
-            output += ' ';
-          } else if (i < resolvedCount) {
-            output += endStr[i];
-          } else {
-            output += glyphPool[Math.floor(Math.random() * glyphPool.length)];
+      setTimeout(() => {
+        let it = 0;
+        const scrambleTimer = setInterval(() => {
+          it += 0.55;
+          const cut = Math.floor(it);
+          let output = '';
+          for (let i = 0; i < len; i++) {
+            output += i < cut ? (endStr.charAt(i) || '') : (startStr.charAt(i) || '');
           }
-        }
+          heroNameText.textContent = output;
 
-        heroNameText.textContent = output;
+          if (cut >= len) {
+            clearInterval(scrambleTimer);
+            heroNameText.textContent = endStr;
+            setTimeout(() => {
+              heroSection.classList.add('is-play');
+            }, 180);
+          }
+        }, 38);
+      }, 650);
 
-        if (step >= totalSteps) {
-          clearInterval(scrambleInterval);
+      // Failsafe so hero never gets stuck hidden
+      setTimeout(() => {
+        if (!heroSection.classList.contains('is-play')) {
           heroNameText.textContent = endStr;
+          heroSection.classList.add('is-play');
         }
-      }, 38);
-    }, 520);
+      }, 3600);
+    }
   }
 
   // ---------- 18. Animated Count-Up Metrics ([data-count]) ----------

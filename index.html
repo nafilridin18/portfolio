@@ -4,6 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NAFIL ARDUL RIDIN — Full-Stack, Applied AI &amp; Systems Engineer</title>
+  <script>
+    (function () {
+      try {
+        var d = document.documentElement;
+        var saved = localStorage.getItem('nafil_portfolio_theme');
+        if (saved) d.setAttribute('data-theme', saved);
+        var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!rm && !location.hash) {
+          d.classList.add('hero-anim');
+        }
+      } catch (e) {}
+    })();
+  </script>
   <meta name="description" content="Portfolio of Nafil Ardul Ridin — 3rd-year CSE student at Daffodil International University (CGPA 3.73), Full-Stack Developer, Machine Learning, Bangla NLP &amp; ESP32 IoT Builder, and HR Manager at StratifyX.Global.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -213,29 +226,24 @@
 
   <main>
     <!-- ==================================================================
-         CINEMATIC EDITORIAL HERO (Scramble Intro + Portrait + Corner Telemetry)
+         CINEMATIC RISING-PORTRAIT HERO (Scramble Name + Rising Portrait + Corner Telemetry)
          ================================================================== -->
-    <section id="top" class="hero-editorial">
+    <section id="top" class="hero" aria-label="Introduction">
+      <div class="hero-stage-bg" aria-hidden="true"></div>
       <div class="hero-grid-pattern" aria-hidden="true"></div>
 
-      <div class="hero-editorial-shell">
-        <!-- Top Status + Scramble Display Name -->
-        <div class="hero-top-cluster">
-          <div class="hero-eyebrow-pill pop-appear">
-            <span class="badge-dot"></span>
-            <span>Available for internships, roles &amp; collaborations</span>
-          </div>
-
-          <h1 class="hero-scramble-name" id="heroName" aria-label="Nafil Ardul Ridin" data-start="HELLO, WORLD!" data-end="NAFIL ARDUL RIDIN">
+      <!-- Title Block: starts centered, scrambles HELLO, WORLD! -> NAFIL ARDUL RIDIN, then glides up -->
+      <div class="hero-title">
+        <div class="hero-title-inner">
+          <h1 class="hero-name" id="heroName" aria-label="Nafil Ardul Ridin" data-start="HELLO, WORLD!" data-end="NAFIL ARDUL RIDIN">
             <span id="heroNameText" aria-hidden="true">NAFIL ARDUL RIDIN</span>
           </h1>
-
-          <div class="hero-meta-bar slide-appear-up stagger-1">
-            <p class="hero-editorial-sub">
+          <div class="hero-meta">
+            <p class="hero-sub">
               <span class="hero-sub-strong">Full-Stack</span>
-              <span class="hero-sub-italic">&amp; Applied AI Engineer</span>
+              <span class="hero-sub-soft">&amp; Applied AI Engineer</span>
             </p>
-            <div class="hero-pill-actions">
+            <div class="hero-actions">
               <a href="#projects" class="hero-circle-pill" aria-label="Explore projects" title="Explore Selected Work">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M7 17L17 7M17 7H8M17 7V16" />
@@ -246,87 +254,52 @@
             </div>
           </div>
         </div>
+      </div>
 
-        <!-- Center Editorial Composition: Left Role Telemetry | Center Portrait | Right Live Counters -->
-        <div class="hero-stage-grid">
-          <!-- Left Corner Telemetry -->
-          <div class="hero-stage-col hero-stage-left slide-appear-left stagger-2">
-            <div class="hero-terminal-chip">
-              <span class="term-prompt">~/nafil</span>
-              <span class="typewriter-text" id="typewriterText">Machine Learning &amp; Applied AI</span>
-            </div>
-            <p class="hero-brief-copy">
-              3rd-year CSE student at <strong>Daffodil International University</strong> (CGPA <strong>3.73</strong>). Builder of <strong>RelieFX</strong> (4th place, SQAT Summit 2026), <strong>AquaSense AI</strong> (ESP32 smart irrigation), and a finalist research poster on <strong>Bangla NLP</strong>.
-            </p>
-            <div class="hero-social-strip">
-              <div class="social-links">
-                <a href="https://github.com/nafilridin18" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub" class="pop-hover">
-                  <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 .5C5.7.5.9 5.3.9 11.6c0 5 3.2 9.2 7.7 10.7.6.1.8-.2.8-.6v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3 1.1.9-.2 1.8-.4 2.8-.4s1.9.1 2.8.4c2.1-1.4 3-1.1 3-1.1.6 1.6.2 2.8.1 3.1.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.7-5.7 7.7-10.7C23.1 5.3 18.3.5 12 .5z"/></svg>
-                </a>
-                <a href="https://www.linkedin.com/in/nafil-ardul-ridin-5853912a7/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn" class="pop-hover">
-                  <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM7 20.4H3.5V9H7v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6C0 23.2.8 24 1.8 24h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
-                </a>
-                <a href="https://www.facebook.com/nafilardulridin/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" class="pop-hover">
-                  <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                </a>
-                <button class="social-copy-btn pop-hover" data-copy="nafilridinssbu@gmail.com" aria-label="Copy Email" title="Copy Primary Email">
-                  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                </button>
-              </div>
-            </div>
+      <!-- Rising Portrait (glides up smoothly after the name scrambles) -->
+      <div class="hero-portrait" id="heroPortrait">
+        <div class="hero-portrait-frame" id="avatarCardWrapper">
+          <div class="hero-portrait-halo" aria-hidden="true"></div>
+          <div class="hero-portrait-mask" id="avatarFrame">
+            <img src="assets/images/profile.jpg" alt="Portrait of Nafil Ardul Ridin" class="hero-portrait-img" id="avatarImg" decoding="async">
           </div>
+        </div>
+      </div>
 
-          <!-- Center Portrait Showcase -->
-          <div class="hero-stage-center slide-appear-up stagger-2">
-            <div class="avatar-card-wrapper" id="avatarCardWrapper">
-              <div class="avatar-glow"></div>
-              <div class="avatar-outer-beam" id="avatarOuterBeam" aria-hidden="true"></div>
-              <div class="avatar-outer-glow-spread" id="avatarOuterSpread" aria-hidden="true"></div>
-
-              <div class="avatar-frame editorial-portrait-frame" id="avatarFrame">
-                <!-- Drop a transparent PNG cutout at assets/images/hero-cutout.png to upgrade automatically, falls back to profile.jpg -->
-                <img src="assets/images/profile.jpg" alt="Portrait of Nafil Ardul Ridin" class="avatar-img" id="avatarImg">
-              </div>
-
-              <div class="floating-badge badge-top-left pop-appear stagger-1">
-                <span class="badge-icon">🏅</span>
-                <div>
-                  <span class="badge-num">4th Place</span>
-                  <span class="badge-sub">SQAT Summit 2026</span>
-                </div>
-              </div>
-
-              <div class="floating-badge badge-bottom-right pop-appear stagger-2">
-                <span class="badge-icon">🎓</span>
-                <div>
-                  <span class="badge-num">3.73</span>
-                  <span class="badge-sub">DIU CGPA • 6th Sem</span>
-                </div>
-              </div>
-            </div>
+      <!-- Bottom-Left Corner Telemetry -->
+      <div class="hero-corner hero-corner-left">
+        <div class="hero-eyebrow-inline">
+          <span class="badge-dot"></span>
+          <span>Available for roles &amp; collaborations</span>
+        </div>
+        <div class="hero-terminal-chip">
+          <span class="term-prompt">~/nafil</span>
+          <span class="typewriter-text" id="typewriterText">Machine Learning &amp; Applied AI</span>
+        </div>
+        <div class="hero-social-strip" style="margin-top:0.85rem;">
+          <div class="social-links">
+            <a href="https://github.com/nafilridin18" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub" class="pop-hover">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.7.5.9 5.3.9 11.6c0 5 3.2 9.2 7.7 10.7.6.1.8-.2.8-.6v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3 1.1.9-.2 1.8-.4 2.8-.4s1.9.1 2.8.4c2.1-1.4 3-1.1 3-1.1.6 1.6.2 2.8.1 3.1.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.7-5.7 7.7-10.7C23.1 5.3 18.3.5 12 .5z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/nafil-ardul-ridin-5853912a7/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn" class="pop-hover">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM7 20.4H3.5V9H7v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6C0 23.2.8 24 1.8 24h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/nafilardulridin/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" class="pop-hover">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <button class="social-copy-btn pop-hover" data-copy="nafilridinssbu@gmail.com" aria-label="Copy Email" title="Copy Primary Email">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </button>
           </div>
+        </div>
+      </div>
 
-          <!-- Right Corner Count-Up Metrics -->
-          <div class="hero-stage-col hero-stage-right slide-appear-right stagger-3">
-            <div class="hero-metric-stack">
-              <div class="hero-metric-item">
-                <span class="hero-metric-num"><span data-count="14">0</span>+</span>
-                <span class="hero-metric-label">Projects Built &amp; Shipped</span>
-              </div>
-              <div class="hero-metric-item">
-                <span class="hero-metric-num"><span data-count="1000">0</span>+</span>
-                <span class="hero-metric-label">DIU CPC Community Impact</span>
-              </div>
-              <div class="hero-metric-item">
-                <span class="hero-metric-num">Top <span data-count="80">0</span></span>
-                <span class="hero-metric-label">Finalist of 2,000+ (UTA)</span>
-              </div>
-              <div class="hero-metric-item">
-                <span class="hero-metric-num">6.5</span>
-                <span class="hero-metric-label">IELTS Academic Band</span>
-              </div>
-            </div>
-          </div>
+      <!-- Bottom-Right Corner Live Count-Up Stats -->
+      <div class="hero-corner hero-corner-right">
+        <div class="hero-stats-inline">
+          <div><span class="stat-num"><span data-count="14">0</span>+</span><span>Projects Built</span></div>
+          <div><span class="stat-num">3.73</span><span>DIU CGPA</span></div>
+          <div><span class="stat-num">4th</span><span>SQAT Summit</span></div>
         </div>
       </div>
     </section>
@@ -364,8 +337,18 @@
         <h2 class="sec-title"><span class="text-gradient">About</span> <em>me</em></h2>
       </div>
 
-      <div class="about-editorial-grid">
-        <div class="about-scroll-card pop-appear">
+      <div class="about-editorial-grid about-portrait-split">
+        <!-- Left Spotlight Portrait (glides in on scroll like reference) -->
+        <figure class="about-figure slide-appear-up" id="aboutFigure">
+          <div class="about-figure-glow" aria-hidden="true"></div>
+          <div class="about-figure-frame">
+            <img src="assets/images/profile.jpg" alt="Nafil Ardul Ridin" loading="lazy" decoding="async">
+          </div>
+        </figure>
+
+        <!-- Right Scroll-Lit Bio + Key Info -->
+        <div class="about-right-stack">
+          <div class="about-scroll-card pop-appear">
           <p class="about-scroll-text" id="aboutText">
             <span class="word">Hey,</span> <span class="word">I'm</span> <span class="word nm">NAFIL</span> <span class="word nm">ARDUL</span> <span class="word nm">RIDIN.</span> <span class="word">A</span> <span class="word">third-year</span> <span class="word k">Computer</span> <span class="word k">Science</span> <span class="word k">&amp;</span> <span class="word k">Engineering</span> <span class="word">student</span> <span class="word">at</span> <span class="word k">Daffodil</span> <span class="word k">International</span> <span class="word k">University</span> <span class="word">maintaining</span> <span class="word">a</span> <span class="word k">3.73</span> <span class="word k">CGPA</span> <span class="word">across</span> <span class="word">6</span> <span class="word">semesters</span> <span class="word">(6th</span> <span class="word">sem.</span> <span class="word">avg:</span> <span class="word">3.735).</span> <span class="word">I</span> <span class="word">combine</span> <span class="word k">full-stack</span> <span class="word k">web</span> <span class="word k">engineering</span> <span class="word">and</span> <span class="word">organizational</span> <span class="word">leadership</span> <span class="word">with</span> <span class="word">hands-on</span> <span class="word">work</span> <span class="word">in</span> <span class="word k">Machine</span> <span class="word k">Learning,</span> <span class="word k">IoT</span> <span class="word k">&amp;</span> <span class="word k">Applied</span> <span class="word k">AI</span> <span class="word">—</span> <span class="word">building</span> <span class="word k">RelieFX</span> <span class="word">(4th</span> <span class="word">place,</span> <span class="word">SQAT</span> <span class="word">Summit</span> <span class="word">2026),</span> <span class="word k">AquaSense</span> <span class="word k">AI</span> <span class="word">on</span> <span class="word">ESP32,</span> <span class="word">and</span> <span class="word">a</span> <span class="word k">finalist</span> <span class="word k">research</span> <span class="word k">poster</span> <span class="word">on</span> <span class="word k">Bangla</span> <span class="word k">NLP.</span> <span class="word">Outside</span> <span class="word">class,</span> <span class="word">I</span> <span class="word">serve</span> <span class="word">as</span> <span class="word k">Senior</span> <span class="word k">Content</span> <span class="word k">Writer</span> <span class="word k">&amp;</span> <span class="word k">HR</span> <span class="word k">Manager</span> <span class="word">at</span> <span class="word k">StratifyX.Global</span> <span class="word">and</span> <span class="word">Executive</span> <span class="word">Member</span> <span class="word">at</span> <span class="word k">DIU</span> <span class="word k">CPC.</span>
           </p>
@@ -452,6 +435,7 @@
               </div>
             </div>
           </div>
+        </div>
         </div>
       </div>
 
@@ -556,137 +540,109 @@
         </div>
       </div>
 
-      <!-- Flagship 4 Alternating Editorial Rows -->
-      <div class="pj-list">
+      <!-- Flagship 4 Typography-First Editorial Cards (No Project Pictures Needed) -->
+      <div class="pj-flagship-grid">
         <!-- 01: RelieFX -->
-        <article class="pj-item">
-          <div class="pj-media tilt-card slide-appear-left" data-initial="R">
-            <img class="pj-img" src="assets/images/projects/reliefx.jpg" alt="RelieFX AI Flood Relief System" loading="lazy" onerror="this.style.display='none'">
-            <div class="pj-media-fallback">
-              <span class="pj-fallback-monogram">RFX</span>
-              <span class="pj-fallback-sub">AI Flood Relief • BanglaBERT • LightGBM</span>
-            </div>
-            <span class="pj-status live">4th Place • Live</span>
-          </div>
-          <div class="pj-text slide-appear-right">
+        <article class="pj-flagship-card tilt-card pop-appear">
+          <div class="pj-card-top">
             <span class="pj-num">01</span>
-            <h3 class="pj-title">RELIEFX <em>AI Flood Relief</em></h3>
-            <div class="pj-tags">
-              <span class="pj-tag is-cat">SQAT Summit 4th Place</span>
-              <span class="pj-tag">PHP &amp; MySQL</span>
-              <span class="pj-tag">BanglaBERT</span>
-              <span class="pj-tag">LightGBM</span>
-              <span class="pj-tag">FastAPI</span>
-            </div>
-            <p class="pj-desc">
-              Privacy-focused disaster relief tracker featuring SHA-256 NID hashing, database triggers, stored procedures, row-level locking (<code>FOR UPDATE</code>) for 7-day multi-NGO duplicate prevention, and a custom multi-byte Levenshtein algorithm (<code>mb_levenshtein</code>) for Bangla fuzzy matching. Integrated with a team-built FastAPI AI layer combining a fine-tuned BanglaBERT SOS classifier, LightGBM flood forecasting, and zero-login GPS SOS triage.
-            </p>
-            <div class="pj-actions">
-              <a class="pj-btn pj-btn-primary" href="https://reliefx.stratifyxglobal.com" target="_blank" rel="noopener">
-                Live Demo
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-              </a>
-              <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/relife_system" target="_blank" rel="noopener">
-                GitHub Code
-              </a>
-            </div>
+            <span class="pj-status-inline live">4th Place • Live</span>
+          </div>
+          <h3 class="pj-title">RELIEFX <em>AI Flood Relief</em></h3>
+          <div class="pj-tags">
+            <span class="pj-tag is-cat">SQAT Summit 4th Place</span>
+            <span class="pj-tag">PHP &amp; MySQL</span>
+            <span class="pj-tag">BanglaBERT</span>
+            <span class="pj-tag">LightGBM</span>
+            <span class="pj-tag">FastAPI</span>
+          </div>
+          <p class="pj-desc">
+            Privacy-focused disaster relief tracker featuring SHA-256 NID hashing, database triggers, stored procedures, row-level locking (<code>FOR UPDATE</code>) for 7-day multi-NGO duplicate prevention, and a custom multi-byte Levenshtein algorithm (<code>mb_levenshtein</code>) for Bangla fuzzy matching. Integrated with a team-built FastAPI AI layer combining a fine-tuned BanglaBERT SOS classifier, LightGBM flood forecasting, and zero-login GPS SOS triage.
+          </p>
+          <div class="pj-actions">
+            <a class="pj-btn pj-btn-primary" href="https://reliefx.stratifyxglobal.com" target="_blank" rel="noopener">
+              Live Demo
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
+            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/relife_system" target="_blank" rel="noopener">
+              GitHub Code
+            </a>
           </div>
         </article>
 
         <!-- 02: AquaSense AI -->
-        <article class="pj-item pj-item-reverse">
-          <div class="pj-media tilt-card slide-appear-right" data-initial="A">
-            <img class="pj-img" src="assets/images/projects/aquasense.jpg" alt="AquaSense AI Smart Irrigation" loading="lazy" onerror="this.style.display='none'">
-            <div class="pj-media-fallback">
-              <span class="pj-fallback-monogram">AQ</span>
-              <span class="pj-fallback-sub">ESP32 Firmware • FastAPI • Neon Postgres</span>
-            </div>
-            <span class="pj-status live">IoT + AI • Live</span>
-          </div>
-          <div class="pj-text slide-appear-left">
+        <article class="pj-flagship-card tilt-card pop-appear stagger-1">
+          <div class="pj-card-top">
             <span class="pj-num">02</span>
-            <h3 class="pj-title">AQUASENSE <em>Smart Irrigation</em></h3>
-            <div class="pj-tags">
-              <span class="pj-tag is-cat">ESP32 &amp; IoT</span>
-              <span class="pj-tag">FastAPI</span>
-              <span class="pj-tag">LightGBM</span>
-              <span class="pj-tag">Neon Postgres</span>
-              <span class="pj-tag">pytest</span>
-            </div>
-            <p class="pj-desc">
-              End-to-end smart irrigation platform (Team of 6, DIU): ESP32 with a soil-moisture sensor polls a cloud server every few seconds while enforcing hardware safety rules locally (30% on, 60% off, 60s max run, 2 min lock-out). The FastAPI backend fuses rule-based logic, Open-Meteo weather data, and two ML models (decision tree + LightGBM moisture forecast), deployed with Neon Postgres, Render, live dashboard, model cards, and a pytest suite.
-            </p>
-            <div class="pj-actions">
-              <a class="pj-btn pj-btn-primary" href="https://aquasense-ai.stratifyxglobal.com" target="_blank" rel="noopener">
-                Live Dashboard
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-              </a>
-              <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/AquaSense" target="_blank" rel="noopener">
-                GitHub Code
-              </a>
-            </div>
+            <span class="pj-status-inline live">IoT + AI • Live</span>
+          </div>
+          <h3 class="pj-title">AQUASENSE <em>Smart Irrigation</em></h3>
+          <div class="pj-tags">
+            <span class="pj-tag is-cat">ESP32 &amp; IoT</span>
+            <span class="pj-tag">FastAPI</span>
+            <span class="pj-tag">LightGBM</span>
+            <span class="pj-tag">Neon Postgres</span>
+            <span class="pj-tag">pytest</span>
+          </div>
+          <p class="pj-desc">
+            End-to-end smart irrigation platform (Team of 6, DIU): ESP32 with a soil-moisture sensor polls a cloud server every few seconds while enforcing hardware safety rules locally (30% on, 60% off, 60s max run, 2 min lock-out). The FastAPI backend fuses rule-based logic, Open-Meteo weather data, and two ML models (decision tree + LightGBM moisture forecast), deployed with Neon Postgres, Render, live dashboard, model cards, and a pytest suite.
+          </p>
+          <div class="pj-actions">
+            <a class="pj-btn pj-btn-primary" href="https://aquasense-ai.stratifyxglobal.com" target="_blank" rel="noopener">
+              Live Dashboard
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
+            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/AquaSense" target="_blank" rel="noopener">
+              GitHub Code
+            </a>
           </div>
         </article>
 
         <!-- 03: OmniCalc -->
-        <article class="pj-item">
-          <div class="pj-media tilt-card slide-appear-left" data-initial="O">
-            <img class="pj-img" src="assets/images/projects/omnicalc.jpg" alt="OmniCalc Compiler Desktop Suite" loading="lazy" onerror="this.style.display='none'">
-            <div class="pj-media-fallback">
-              <span class="pj-fallback-monogram">AST</span>
-              <span class="pj-fallback-sub">C Engine • Flex &amp; Bison • pywebview</span>
-            </div>
-            <span class="pj-status">Compiler Suite</span>
-          </div>
-          <div class="pj-text slide-appear-right">
+        <article class="pj-flagship-card tilt-card pop-appear stagger-2">
+          <div class="pj-card-top">
             <span class="pj-num">03</span>
-            <h3 class="pj-title">OMNICALC <em>Compiler Suite</em></h3>
-            <div class="pj-tags">
-              <span class="pj-tag is-cat">Compiler Design</span>
-              <span class="pj-tag">C Engine</span>
-              <span class="pj-tag">Flex &amp; Bison</span>
-              <span class="pj-tag">Python pywebview</span>
-            </div>
-            <p class="pj-desc">
-              Multi-domain computational desktop suite built on custom compiler theory. Uses Flex and Bison to construct Context-Free Grammars (CFGs), handle operator precedence, and build dynamic Abstract Syntax Trees (ASTs) for symbolic math and matrix operations, bridging a high-speed C execution engine to a modern HTML/JS GUI via Python <code>pywebview</code>.
-            </p>
-            <div class="pj-actions">
-              <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/OmniCalc" target="_blank" rel="noopener">
-                GitHub Code
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-              </a>
-            </div>
+            <span class="pj-status-inline">Compiler Suite</span>
+          </div>
+          <h3 class="pj-title">OMNICALC <em>Compiler Suite</em></h3>
+          <div class="pj-tags">
+            <span class="pj-tag is-cat">Compiler Design</span>
+            <span class="pj-tag">C Engine</span>
+            <span class="pj-tag">Flex &amp; Bison</span>
+            <span class="pj-tag">Python pywebview</span>
+          </div>
+          <p class="pj-desc">
+            Multi-domain computational desktop suite built on custom compiler theory. Uses Flex and Bison to construct Context-Free Grammars (CFGs), handle operator precedence, and build dynamic Abstract Syntax Trees (ASTs) for symbolic math and matrix operations, bridging a high-speed C execution engine to a modern HTML/JS GUI via Python <code>pywebview</code>.
+          </p>
+          <div class="pj-actions">
+            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/OmniCalc" target="_blank" rel="noopener">
+              GitHub Code
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
           </div>
         </article>
 
         <!-- 04: Curve Fitting & Predictive Modeling -->
-        <article class="pj-item pj-item-reverse">
-          <div class="pj-media tilt-card slide-appear-right" data-initial="C">
-            <img class="pj-img" src="assets/images/projects/curvefitting.jpg" alt="Curve Fitting Web App" loading="lazy" onerror="this.style.display='none'">
-            <div class="pj-media-fallback">
-              <span class="pj-fallback-monogram">R²</span>
-              <span class="pj-fallback-sub">Python • Streamlit • Plotly Diagnostics</span>
-            </div>
-            <span class="pj-status">Numerical ML</span>
-          </div>
-          <div class="pj-text slide-appear-left">
+        <article class="pj-flagship-card tilt-card pop-appear stagger-3">
+          <div class="pj-card-top">
             <span class="pj-num">04</span>
-            <h3 class="pj-title">CURVE FITTING <em>Predictive App</em></h3>
-            <div class="pj-tags">
-              <span class="pj-tag is-cat">Numerical Analysis</span>
-              <span class="pj-tag">Python</span>
-              <span class="pj-tag">Streamlit</span>
-              <span class="pj-tag">Plotly</span>
-            </div>
-            <p class="pj-desc">
-              Full-featured numerical analysis web app solving Least Squares Normal Equations from scratch without library fitting functions. Implements non-linear data linearization (Exponential, Power, Logarithmic), higher-order polynomial regression, interactive Plotly residual diagnostics, and automated model evaluation (R², RMSE).
-            </p>
-            <div class="pj-actions">
-              <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/curve_fitting" target="_blank" rel="noopener">
-                GitHub Code
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-              </a>
-            </div>
+            <span class="pj-status-inline">Numerical ML</span>
+          </div>
+          <h3 class="pj-title">CURVE FITTING <em>Predictive App</em></h3>
+          <div class="pj-tags">
+            <span class="pj-tag is-cat">Numerical Analysis</span>
+            <span class="pj-tag">Python</span>
+            <span class="pj-tag">Streamlit</span>
+            <span class="pj-tag">Plotly</span>
+          </div>
+          <p class="pj-desc">
+            Full-featured numerical analysis web app solving Least Squares Normal Equations from scratch without library fitting functions. Implements non-linear data linearization (Exponential, Power, Logarithmic), higher-order polynomial regression, interactive Plotly residual diagnostics, and automated model evaluation (R², RMSE).
+          </p>
+          <div class="pj-actions">
+            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/curve_fitting" target="_blank" rel="noopener">
+              GitHub Code
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
           </div>
         </article>
       </div>
