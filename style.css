@@ -5273,6 +5273,35 @@ html.hero-anim .hero:not(.is-play) .hero-corner {
   }
 }
 
+/* Standalone Leadership & Awards Grids */
+.leadership-grid,
+.awards-grid-standalone {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.35rem;
+}
+
+.leadership-grid .activity-item,
+.awards-grid-standalone .award-box {
+  height: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--card-shadow);
+}
+
+.nav-menu {
+  gap: 1.15rem;
+}
+
+@media (max-width: 900px) {
+  .leadership-grid,
+  .awards-grid-standalone {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.01ms !important;

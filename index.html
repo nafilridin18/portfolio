@@ -102,12 +102,6 @@
       <path fill="#e07a5f" d="M64 12L16 40v48l48 28 48-28V40L64 12zm0 16.5l33.8 19.7L64 68 30.2 48.2 64 28.5zM26 53.6l33 19.3v39.4L26 93V53.6zm43 58.7V72.9l33-19.3V93l-33 19.3z"/>
       <circle cx="64" cy="68" r="8" fill="#ffd5c2"/>
     </symbol>
-    <symbol id="logo-linux" viewBox="0 0 128 128">
-      <path fill="#FCC624" d="M64 12c-15.5 0-24 13.5-24 28.5 0 7.8 1.8 16.5 4.5 23.5-6.5 4.2-12.5 12.5-12.5 22 0 14.8 11.2 24 24 24h16c12.8 0 24-9.2 24-24 0-9.5-6-17.8-12.5-22 2.7-7 4.5-15.7 4.5-23.5C88 25.5 79.5 12 64 12z"/>
-      <circle cx="54" cy="36" r="4" fill="#000"/>
-      <circle cx="74" cy="36" r="4" fill="#000"/>
-      <path fill="#E69138" d="M64 42c-5 0-8 3-8 5 0 3 3 5 8 5s8-2 8-5c0-2-3-5-8-5z"/>
-    </symbol>
     <symbol id="logo-database" viewBox="0 0 128 128">
       <ellipse cx="64" cy="28" rx="46" ry="16" fill="#33A9DC"/>
       <path fill="#1572B6" d="M18 28v28c0 8.8 20.6 16 46 16s46-7.2 46-16V28H18z"/>
@@ -167,13 +161,13 @@
   <div class="glow-bg glow-warm" aria-hidden="true"></div>
   <div class="glow-bg glow-ember" aria-hidden="true"></div>
 
-  <!-- Toast Notification for Copy Actions -->
+  <!-- Toast Notification -->
   <div class="toast-notification" id="toastNotification" role="alert" aria-live="polite">
     <span class="toast-icon">✓</span>
     <span class="toast-text" id="toastText">Copied to clipboard!</span>
   </div>
 
-  <!-- Navigation Bar -->
+  <!-- Navigation Bar (Exact Sequence) -->
   <header class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#top" class="brand" aria-label="Home">
@@ -182,12 +176,14 @@
 
       <nav class="nav-menu" id="navMenu">
         <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Academic</a>
         <a href="#research" class="nav-link">Research</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#skills" class="nav-link">Skills</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#leadership" class="nav-link">Leadership</a>
+        <a href="#awards" class="nav-link">Awards</a>
+        <a href="#certifications" class="nav-link">Certs</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
@@ -226,13 +222,12 @@
 
   <main>
     <!-- ==================================================================
-         CINEMATIC RISING-PORTRAIT HERO (Scramble Name + Rising Portrait + Corner Telemetry)
+         CINEMATIC RISING-CUTOUT HERO
          ================================================================== -->
     <section id="top" class="hero" aria-label="Introduction">
       <div class="hero-stage-bg" aria-hidden="true"></div>
       <div class="hero-grid-pattern" aria-hidden="true"></div>
 
-      <!-- Title Block: starts centered, scrambles HELLO, WORLD! -> NAFIL ARDUL RIDIN, then glides up -->
       <div class="hero-title">
         <div class="hero-title-inner">
           <h1 class="hero-name" id="heroName" aria-label="Nafil Ardul Ridin" data-start="HELLO, WORLD!" data-end="NAFIL ARDUL RIDIN">
@@ -244,7 +239,7 @@
               <span class="hero-sub-soft">&amp; Applied AI Engineer</span>
             </p>
             <div class="hero-actions">
-              <a href="#projects" class="hero-circle-pill" aria-label="Explore projects" title="Explore Selected Work">
+              <a href="#projects" class="hero-circle-pill" aria-label="Explore projects" title="Explore Projects">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M7 17L17 7M17 7H8M17 7V16" />
                 </svg>
@@ -256,7 +251,7 @@
         </div>
       </div>
 
-      <!-- Rising Transparent Cutout Portrait (rises cleanly over giant name like reference) -->
+      <!-- Rising High-Res Transparent Cutout Portrait -->
       <div class="hero-portrait" id="heroPortrait">
         <div class="hero-portrait-halo" aria-hidden="true"></div>
         <img src="assets/images/hero-cutout.png" alt="Portrait of Nafil Ardul Ridin" class="hero-cutout-img" id="avatarImg" decoding="async">
@@ -290,7 +285,7 @@
         </div>
       </div>
 
-      <!-- Bottom-Right Corner Live Count-Up Stats -->
+      <!-- Bottom-Right Corner Count-Up Stats -->
       <div class="hero-corner hero-corner-right">
         <div class="hero-stats-inline">
           <div><span class="stat-num"><span data-count="14">0</span>+</span><span>Projects Built</span></div>
@@ -300,9 +295,7 @@
       </div>
     </section>
 
-    <!-- ==================================================================
-         KINETIC STATEMENT MARQUEE STRIP
-         ================================================================== -->
+    <!-- Kinetic Statement Marquee Strip -->
     <div class="statement-marquee" aria-hidden="true">
       <div class="statement-track">
         <span>AVAILABLE FOR WORK</span><span class="statement-dot">✦</span>
@@ -321,7 +314,7 @@
     </div>
 
     <!-- ==================================================================
-         ABOUT SECTION (Scroll-Lit Paragraph + Key Specs + 4-Row Alternating Marquee)
+         1. ABOUT ME
          ================================================================== -->
     <section id="about" class="section">
       <div class="section-kicker slide-appear-up">
@@ -334,7 +327,6 @@
       </div>
 
       <div class="about-editorial-grid about-portrait-split">
-        <!-- Left Spotlight Portrait (glides in on scroll like reference) -->
         <figure class="about-figure slide-appear-up" id="aboutFigure">
           <div class="about-figure-glow" aria-hidden="true"></div>
           <div class="about-figure-frame">
@@ -342,100 +334,57 @@
           </div>
         </figure>
 
-        <!-- Right Scroll-Lit Bio + Key Info -->
         <div class="about-right-stack">
           <div class="about-scroll-card pop-appear">
-          <p class="about-scroll-text" id="aboutText">
-            <span class="word">Hey,</span> <span class="word">I'm</span> <span class="word nm">NAFIL</span> <span class="word nm">ARDUL</span> <span class="word nm">RIDIN.</span> <span class="word">A</span> <span class="word">third-year</span> <span class="word k">Computer</span> <span class="word k">Science</span> <span class="word k">&amp;</span> <span class="word k">Engineering</span> <span class="word">student</span> <span class="word">at</span> <span class="word k">Daffodil</span> <span class="word k">International</span> <span class="word k">University</span> <span class="word">maintaining</span> <span class="word">a</span> <span class="word k">3.73</span> <span class="word k">CGPA</span> <span class="word">across</span> <span class="word">6</span> <span class="word">semesters</span> <span class="word">(6th</span> <span class="word">sem.</span> <span class="word">avg:</span> <span class="word">3.735).</span> <span class="word">I</span> <span class="word">combine</span> <span class="word k">full-stack</span> <span class="word k">web</span> <span class="word k">engineering</span> <span class="word">and</span> <span class="word">organizational</span> <span class="word">leadership</span> <span class="word">with</span> <span class="word">hands-on</span> <span class="word">work</span> <span class="word">in</span> <span class="word k">Machine</span> <span class="word k">Learning,</span> <span class="word k">IoT</span> <span class="word k">&amp;</span> <span class="word k">Applied</span> <span class="word k">AI</span> <span class="word">—</span> <span class="word">building</span> <span class="word k">RelieFX</span> <span class="word">(4th</span> <span class="word">place,</span> <span class="word">SQAT</span> <span class="word">Summit</span> <span class="word">2026),</span> <span class="word k">AquaSense</span> <span class="word k">AI</span> <span class="word">on</span> <span class="word">ESP32,</span> <span class="word">and</span> <span class="word">a</span> <span class="word k">finalist</span> <span class="word k">research</span> <span class="word k">poster</span> <span class="word">on</span> <span class="word k">Bangla</span> <span class="word k">NLP.</span> <span class="word">Outside</span> <span class="word">class,</span> <span class="word">I</span> <span class="word">serve</span> <span class="word">as</span> <span class="word k">Senior</span> <span class="word k">Content</span> <span class="word k">Writer</span> <span class="word k">&amp;</span> <span class="word k">HR</span> <span class="word k">Manager</span> <span class="word">at</span> <span class="word k">StratifyX.Global</span> <span class="word">and</span> <span class="word">Executive</span> <span class="word">Member</span> <span class="word">at</span> <span class="word k">DIU</span> <span class="word k">CPC.</span>
-          </p>
+            <p class="about-scroll-text" id="aboutText">
+              <span class="word">Hey,</span> <span class="word">I'm</span> <span class="word nm">NAFIL</span> <span class="word nm">ARDUL</span> <span class="word nm">RIDIN.</span> <span class="word">A</span> <span class="word">third-year</span> <span class="word k">Computer</span> <span class="word k">Science</span> <span class="word k">&amp;</span> <span class="word k">Engineering</span> <span class="word">student</span> <span class="word">at</span> <span class="word k">Daffodil</span> <span class="word k">International</span> <span class="word k">University</span> <span class="word">maintaining</span> <span class="word">a</span> <span class="word k">3.73</span> <span class="word k">CGPA</span> <span class="word">across</span> <span class="word">6</span> <span class="word">semesters</span> <span class="word">(6th</span> <span class="word">sem.</span> <span class="word">avg:</span> <span class="word">3.735).</span> <span class="word">I</span> <span class="word">combine</span> <span class="word k">full-stack</span> <span class="word k">web</span> <span class="word k">engineering</span> <span class="word">and</span> <span class="word">organizational</span> <span class="word">leadership</span> <span class="word">with</span> <span class="word">hands-on</span> <span class="word">work</span> <span class="word">in</span> <span class="word k">Machine</span> <span class="word k">Learning,</span> <span class="word k">IoT</span> <span class="word k">&amp;</span> <span class="word k">Applied</span> <span class="word k">AI</span> <span class="word">—</span> <span class="word">building</span> <span class="word k">RelieFX</span> <span class="word">(4th</span> <span class="word">place,</span> <span class="word">SQAT</span> <span class="word">Summit</span> <span class="word">2026),</span> <span class="word k">AquaSense</span> <span class="word k">AI</span> <span class="word">on</span> <span class="word">ESP32,</span> <span class="word">and</span> <span class="word">a</span> <span class="word k">finalist</span> <span class="word k">research</span> <span class="word k">poster</span> <span class="word">on</span> <span class="word k">Bangla</span> <span class="word k">NLP.</span> <span class="word">Outside</span> <span class="word">class,</span> <span class="word">I</span> <span class="word">serve</span> <span class="word">as</span> <span class="word k">Senior</span> <span class="word k">Content</span> <span class="word k">Writer</span> <span class="word k">&amp;</span> <span class="word k">HR</span> <span class="word k">Manager</span> <span class="word">at</span> <span class="word k">StratifyX.Global</span> <span class="word">and</span> <span class="word">Executive</span> <span class="word">Member</span> <span class="word">at</span> <span class="word k">DIU</span> <span class="word k">CPC.</span>
+            </p>
 
-          <div class="about-chips">
-            <span class="about-chip">Dhaka, Bangladesh</span>
-            <span class="about-chip">Full-Stack &amp; FastAPI</span>
-            <span class="about-chip">Bangla NLP &amp; ML</span>
-            <span class="about-chip">ESP32 IoT &amp; Compilers</span>
-            <span class="about-chip">HR &amp; Content Lead</span>
+            <div class="about-chips">
+              <span class="about-chip">Dhaka, Bangladesh</span>
+              <span class="about-chip">Full-Stack &amp; FastAPI</span>
+              <span class="about-chip">Bangla NLP &amp; ML</span>
+              <span class="about-chip">ESP32 IoT &amp; Compilers</span>
+              <span class="about-chip">HR &amp; Content Lead</span>
+            </div>
+
+            <div class="about-action-strip">
+              <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener" class="btn btn-secondary pop-hover">
+                View Verified Certificates Drive ↗
+              </a>
+              <button class="btn btn-ghost pop-hover" id="viewBioDetailsBtn">
+                Personal Bio Specs
+              </button>
+            </div>
           </div>
 
-          <div class="about-action-strip">
-            <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener" class="btn btn-secondary pop-hover">
-              View Verified Certificates Drive ↗
-            </a>
-            <button class="btn btn-ghost pop-hover" id="viewBioDetailsBtn">
-              Personal Bio Specs
-            </button>
-          </div>
-        </div>
+          <div class="about-cards-col">
+            <div class="profile-card pop-appear">
+              <h3 class="card-mini-title">Key Information</h3>
+              <ul class="meta-list">
+                <li><span class="meta-key">Location:</span><span class="meta-val">Dhanmondi, Dhaka-1209, Bangladesh</span></li>
+                <li><span class="meta-key">Phone:</span><span class="meta-val"><a href="tel:01742541999" class="link-hover">01742541999</a><button class="inline-copy-btn pop-hover" data-copy="01742541999">Copy</button></span></li>
+                <li><span class="meta-key">Primary Email:</span><span class="meta-val"><a href="mailto:nafilridinssbu@gmail.com" class="link-hover">nafilridinssbu@gmail.com</a><button class="inline-copy-btn pop-hover" data-copy="nafilridinssbu@gmail.com">Copy</button></span></li>
+                <li><span class="meta-key">Academic Email:</span><span class="meta-val"><a href="mailto:ardul242-15-705@diu.edu.bd" class="link-hover">ardul242-15-705@diu.edu.bd</a><button class="inline-copy-btn pop-hover" data-copy="ardul242-15-705@diu.edu.bd">Copy</button></span></li>
+                <li><span class="meta-key">Professional:</span><span class="meta-val"><a href="mailto:nafilridin.personal.info@gmail.com" class="link-hover">nafilridin.personal.info@gmail.com</a><button class="inline-copy-btn pop-hover" data-copy="nafilridin.personal.info@gmail.com">Copy</button></span></li>
+              </ul>
+            </div>
 
-        <div class="about-cards-col slide-appear-right">
-          <div class="profile-card pop-appear">
-            <h3 class="card-mini-title">Key Information</h3>
-            <ul class="meta-list">
-              <li>
-                <span class="meta-key">Location:</span>
-                <span class="meta-val">Dhanmondi, Dhaka-1209, Bangladesh</span>
-              </li>
-              <li>
-                <span class="meta-key">Phone:</span>
-                <span class="meta-val">
-                  <a href="tel:01742541999" class="link-hover">01742541999</a>
-                  <button class="inline-copy-btn pop-hover" data-copy="01742541999" title="Copy Phone">Copy</button>
-                </span>
-              </li>
-              <li>
-                <span class="meta-key">Primary Email:</span>
-                <span class="meta-val">
-                  <a href="mailto:nafilridinssbu@gmail.com" class="link-hover">nafilridinssbu@gmail.com</a>
-                  <button class="inline-copy-btn pop-hover" data-copy="nafilridinssbu@gmail.com" title="Copy Email">Copy</button>
-                </span>
-              </li>
-              <li>
-                <span class="meta-key">Academic Email:</span>
-                <span class="meta-val">
-                  <a href="mailto:ardul242-15-705@diu.edu.bd" class="link-hover">ardul242-15-705@diu.edu.bd</a>
-                  <button class="inline-copy-btn pop-hover" data-copy="ardul242-15-705@diu.edu.bd" title="Copy Academic Email">Copy</button>
-                </span>
-              </li>
-              <li>
-                <span class="meta-key">Professional:</span>
-                <span class="meta-val">
-                  <a href="mailto:nafilridin.personal.info@gmail.com" class="link-hover">nafilridin.personal.info@gmail.com</a>
-                  <button class="inline-copy-btn pop-hover" data-copy="nafilridin.personal.info@gmail.com" title="Copy Professional Email">Copy</button>
-                </span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="profile-card personal-details-card pop-appear stagger-1" id="personalDetailsCard">
-            <h3 class="card-mini-title">Personal Details</h3>
-            <div class="details-grid">
-              <div class="detail-cell">
-                <span class="cell-label">Date of Birth</span>
-                <span class="cell-value">18 March, 2004</span>
-              </div>
-              <div class="detail-cell">
-                <span class="cell-label">Nationality</span>
-                <span class="cell-value">Bangladeshi</span>
-              </div>
-              <div class="detail-cell">
-                <span class="cell-label">Blood Group</span>
-                <span class="cell-value">O+ (Positive)</span>
-              </div>
-              <div class="detail-cell">
-                <span class="cell-label">SSC &amp; HSC</span>
-                <span class="cell-value">GPA 5.00 (BNMPC)</span>
-              </div>
-              <div class="detail-cell full-width">
-                <span class="cell-label">Permanent Address</span>
-                <span class="cell-value">Rayerbazar Nimtola, 256/6 Sultanganj Road, Dhaka 1209</span>
+            <div class="profile-card personal-details-card pop-appear stagger-1" id="personalDetailsCard">
+              <h3 class="card-mini-title">Personal Details</h3>
+              <div class="details-grid">
+                <div class="detail-cell"><span class="cell-label">Date of Birth</span><span class="cell-value">18 March, 2004</span></div>
+                <div class="detail-cell"><span class="cell-label">Nationality</span><span class="cell-value">Bangladeshi</span></div>
+                <div class="detail-cell"><span class="cell-label">Blood Group</span><span class="cell-value">O+ (Positive)</span></div>
+                <div class="detail-cell"><span class="cell-label">SSC &amp; HSC</span><span class="cell-value">GPA 5.00 (BNMPC)</span></div>
+                <div class="detail-cell full-width"><span class="cell-label">Permanent Address</span><span class="cell-value">Rayerbazar Nimtola, 256/6 Sultanganj Road, Dhaka 1209</span></div>
               </div>
             </div>
           </div>
         </div>
-        </div>
       </div>
 
-      <!-- 4-Row Alternating Multi-Track Competency Marquee (Inspired by Reference) -->
+      <!-- 3-Row Alternating Competency Marquee -->
       <div class="multi-marquee" aria-label="Skills and domains overview">
         <div class="mm-row">
           <div class="mm-track">
@@ -459,7 +408,66 @@
     </section>
 
     <!-- ==================================================================
-         RESEARCH SECTION
+         2. ACADEMIC BACKGROUND
+         ================================================================== -->
+    <section id="education" class="section">
+      <div class="section-kicker slide-appear-up">
+        <span class="kicker-eyebrow">academic.edu</span>
+        <span class="kicker-rule"></span>
+        <span class="kicker-count">03 degrees</span>
+      </div>
+      <div class="section-header-editorial slide-appear-up">
+        <h2 class="sec-title"><span class="text-gradient">Academic</span> <em>background</em></h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card highlighted-edu tilt-card pop-appear stagger-1">
+          <div class="edu-top-row">
+            <span class="edu-badge">Undergraduate</span>
+            <span class="edu-duration">2024 – Present</span>
+          </div>
+          <h3 class="edu-degree">Bachelor of Science (BSc) in Computer Science &amp; Engineering</h3>
+          <p class="edu-institution">Daffodil International University</p>
+          <div class="edu-grade-pill">
+            <span class="grade-label">CGPA:</span>
+            <span class="grade-number">3.73</span>
+            <span class="grade-context">(6th Sem. Avg: 3.735)</span>
+          </div>
+          <p class="edu-sub">Student ID: 242-15-705 • Full-Stack, Machine Learning, Bangla NLP &amp; IoT Systems.</p>
+        </div>
+
+        <div class="edu-card tilt-card pop-appear stagger-2">
+          <div class="edu-top-row">
+            <span class="edu-badge">Higher Secondary</span>
+            <span class="edu-duration">2023</span>
+          </div>
+          <h3 class="edu-degree">Higher Secondary Certificate (HSC)</h3>
+          <p class="edu-institution">Birshrestha Noor Mohammed Public College</p>
+          <div class="edu-grade-pill">
+            <span class="grade-label">Result:</span>
+            <span class="grade-number">GPA 5.00 / 5.00</span>
+          </div>
+          <p class="edu-sub">Completed with a background in Science securing highest distinction.</p>
+        </div>
+
+        <div class="edu-card tilt-card pop-appear stagger-3">
+          <div class="edu-top-row">
+            <span class="edu-badge">Secondary School</span>
+            <span class="edu-duration">2021</span>
+          </div>
+          <h3 class="edu-degree">Secondary School Certificate (SSC)</h3>
+          <p class="edu-institution">Birshrestha Noor Mohammed Public College</p>
+          <div class="edu-grade-pill">
+            <span class="grade-label">Result:</span>
+            <span class="grade-number">GPA 5.00 / 5.00</span>
+          </div>
+          <p class="edu-sub">Completed with a background in Science securing highest distinction.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         3. RESEARCH
          ================================================================== -->
     <section id="research" class="section">
       <div class="section-kicker slide-appear-up">
@@ -516,19 +524,19 @@
     </section>
 
     <!-- ==================================================================
-         PROJECTS SECTION (Alternating Editorial Selected Work + Filterable Archive)
+         4. PROJECTS (All 14 Unified Together in One Filterable Grid)
          ================================================================== -->
     <section id="projects" class="section">
       <div class="section-kicker slide-appear-up">
         <span class="kicker-eyebrow">projects.build()</span>
         <span class="kicker-rule"></span>
-        <span class="kicker-count">14 built</span>
+        <span class="kicker-count">14 projects</span>
       </div>
 
       <div class="projects-editorial-head slide-appear-up">
-        <h2 class="sec-title"><span class="text-gradient">Selected</span> <em>work</em></h2>
+        <h2 class="sec-title"><span class="text-gradient">Engineering</span> <em>projects</em></h2>
         <div class="projects-head-side">
-          <p>Production platforms, applied AI/ML backends, ESP32 IoT firmware, compiler suites, and hardware prototypes built end-to-end.</p>
+          <p>All 14 software platforms, applied AI/ML backends, ESP32 IoT systems, compiler suites, and hardware prototypes in one place.</p>
           <a href="https://github.com/nafilridin18" target="_blank" rel="noopener" class="pj-btn pj-btn-primary">
             All on GitHub
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
@@ -536,126 +544,73 @@
         </div>
       </div>
 
-      <!-- Flagship 4 Typography-First Editorial Cards (No Project Pictures Needed) -->
-      <div class="pj-flagship-grid">
-        <!-- 01: RelieFX -->
-        <article class="pj-flagship-card tilt-card pop-appear">
-          <div class="pj-card-top">
-            <span class="pj-num">01</span>
-            <span class="pj-status-inline live">4th Place • Live</span>
-          </div>
-          <h3 class="pj-title">RELIEFX <em>AI Flood Relief</em></h3>
-          <div class="pj-tags">
-            <span class="pj-tag is-cat">SQAT Summit 4th Place</span>
-            <span class="pj-tag">PHP &amp; MySQL</span>
-            <span class="pj-tag">BanglaBERT</span>
-            <span class="pj-tag">LightGBM</span>
-            <span class="pj-tag">FastAPI</span>
-          </div>
-          <p class="pj-desc">
-            Privacy-focused disaster relief tracker featuring SHA-256 NID hashing, database triggers, stored procedures, row-level locking (<code>FOR UPDATE</code>) for 7-day multi-NGO duplicate prevention, and a custom multi-byte Levenshtein algorithm (<code>mb_levenshtein</code>) for Bangla fuzzy matching. Integrated with a team-built FastAPI AI layer combining a fine-tuned BanglaBERT SOS classifier, LightGBM flood forecasting, and zero-login GPS SOS triage.
-          </p>
-          <div class="pj-actions">
-            <a class="pj-btn pj-btn-primary" href="https://reliefx.stratifyxglobal.com" target="_blank" rel="noopener">
-              Live Demo
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-            </a>
-            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/relife_system" target="_blank" rel="noopener">
-              GitHub Code
-            </a>
-          </div>
-        </article>
-
-        <!-- 02: AquaSense AI -->
-        <article class="pj-flagship-card tilt-card pop-appear stagger-1">
-          <div class="pj-card-top">
-            <span class="pj-num">02</span>
-            <span class="pj-status-inline live">IoT + AI • Live</span>
-          </div>
-          <h3 class="pj-title">AQUASENSE <em>Smart Irrigation</em></h3>
-          <div class="pj-tags">
-            <span class="pj-tag is-cat">ESP32 &amp; IoT</span>
-            <span class="pj-tag">FastAPI</span>
-            <span class="pj-tag">LightGBM</span>
-            <span class="pj-tag">Neon Postgres</span>
-            <span class="pj-tag">pytest</span>
-          </div>
-          <p class="pj-desc">
-            End-to-end smart irrigation platform (Team of 6, DIU): ESP32 with a soil-moisture sensor polls a cloud server every few seconds while enforcing hardware safety rules locally (30% on, 60% off, 60s max run, 2 min lock-out). The FastAPI backend fuses rule-based logic, Open-Meteo weather data, and two ML models (decision tree + LightGBM moisture forecast), deployed with Neon Postgres, Render, live dashboard, model cards, and a pytest suite.
-          </p>
-          <div class="pj-actions">
-            <a class="pj-btn pj-btn-primary" href="https://aquasense-ai.stratifyxglobal.com" target="_blank" rel="noopener">
-              Live Dashboard
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-            </a>
-            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/AquaSense" target="_blank" rel="noopener">
-              GitHub Code
-            </a>
-          </div>
-        </article>
-
-        <!-- 03: OmniCalc -->
-        <article class="pj-flagship-card tilt-card pop-appear stagger-2">
-          <div class="pj-card-top">
-            <span class="pj-num">03</span>
-            <span class="pj-status-inline">Compiler Suite</span>
-          </div>
-          <h3 class="pj-title">OMNICALC <em>Compiler Suite</em></h3>
-          <div class="pj-tags">
-            <span class="pj-tag is-cat">Compiler Design</span>
-            <span class="pj-tag">C Engine</span>
-            <span class="pj-tag">Flex &amp; Bison</span>
-            <span class="pj-tag">Python pywebview</span>
-          </div>
-          <p class="pj-desc">
-            Multi-domain computational desktop suite built on custom compiler theory. Uses Flex and Bison to construct Context-Free Grammars (CFGs), handle operator precedence, and build dynamic Abstract Syntax Trees (ASTs) for symbolic math and matrix operations, bridging a high-speed C execution engine to a modern HTML/JS GUI via Python <code>pywebview</code>.
-          </p>
-          <div class="pj-actions">
-            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/OmniCalc" target="_blank" rel="noopener">
-              GitHub Code
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- 04: Curve Fitting & Predictive Modeling -->
-        <article class="pj-flagship-card tilt-card pop-appear stagger-3">
-          <div class="pj-card-top">
-            <span class="pj-num">04</span>
-            <span class="pj-status-inline">Numerical ML</span>
-          </div>
-          <h3 class="pj-title">CURVE FITTING <em>Predictive App</em></h3>
-          <div class="pj-tags">
-            <span class="pj-tag is-cat">Numerical Analysis</span>
-            <span class="pj-tag">Python</span>
-            <span class="pj-tag">Streamlit</span>
-            <span class="pj-tag">Plotly</span>
-          </div>
-          <p class="pj-desc">
-            Full-featured numerical analysis web app solving Least Squares Normal Equations from scratch without library fitting functions. Implements non-linear data linearization (Exponential, Power, Logarithmic), higher-order polynomial regression, interactive Plotly residual diagnostics, and automated model evaluation (R², RMSE).
-          </p>
-          <div class="pj-actions">
-            <a class="pj-btn pj-btn-ghost" href="https://github.com/nafilridin18/curve_fitting" target="_blank" rel="noopener">
-              GitHub Code
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
-            </a>
-          </div>
-        </article>
-      </div>
-
-      <!-- Remaining 10 Projects in Interactive Filterable Archive -->
-      <div class="archive-header slide-appear-up">
-        <h3 class="archive-title">More Projects &amp; Hardware Prototypes</h3>
-        <div class="project-filters" id="projectFilters" role="tablist">
-          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (10)</button>
-          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Full-Stack &amp; Web</button>
-          <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Apps &amp; Contest</button>
-          <button class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">Hardware &amp; Circuits</button>
-        </div>
+      <div class="project-filters slide-appear-up stagger-1" id="projectFilters" role="tablist">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (14)</button>
+        <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">AI &amp; Systems</button>
+        <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Full-Stack &amp; Web</button>
+        <button class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">Hardware &amp; IoT</button>
       </div>
 
       <div class="projects-grid" id="projectsGrid">
-        <!-- Newslens -->
+        <!-- 1. RelieFX -->
+        <article class="project-card tilt-card pop-appear" data-category="systems">
+          <div class="project-badge">4th Place SQAT Summit • AI &amp; Systems • 2026</div>
+          <div class="project-main">
+            <div class="project-org"><a href="https://stratifyxglobal.com/" target="_blank" rel="noopener" class="link-hover">StratifyX.Global ↗</a> / Daffodil International University</div>
+            <h3 class="project-title">RelieFX – AI-Enhanced Flood Relief System</h3>
+            <p class="project-description">Privacy-focused disaster relief tracker (PHP &amp; MySQL) with SHA-256 NID hashing, database triggers, stored procedures, row-level locking (FOR UPDATE) for 7-day multi-NGO duplicate prevention, and custom multi-byte Levenshtein (mb_levenshtein) Bangla fuzzy matching. Integrated with a team-built FastAPI AI layer (BanglaBERT SOS classifier, LightGBM flood forecasting, zero-login GPS SOS triage).</p>
+            <div class="project-tags"><span>PHP &amp; MySQL</span><span>BanglaBERT</span><span>LightGBM</span><span>FastAPI</span></div>
+          </div>
+          <div class="project-footer project-footer-dual">
+            <a href="https://reliefx.stratifyxglobal.com" target="_blank" rel="noopener" class="project-action-link project-live-link"><span>Live Demo</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://github.com/nafilridin18/relife_system" target="_blank" rel="noopener" class="project-action-link"><span>GitHub</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+
+        <!-- 2. AquaSense AI -->
+        <article class="project-card tilt-card pop-appear" data-category="hardware">
+          <div class="project-badge">IoT &amp; Applied AI • Live • 2026</div>
+          <div class="project-main">
+            <div class="project-org">Microprocessor Course Project, DIU &middot; Team of 6</div>
+            <h3 class="project-title">AquaSense AI – Smart Irrigation with ESP32</h3>
+            <p class="project-description">ESP32 + soil-moisture sensor polls a cloud API every few seconds while enforcing hardware safety lockouts locally (30% on, 60% off, 60s max run, 2 min lock-out). FastAPI backend fuses rule-based logic, Open-Meteo weather data, and two ML models (decision tree + LightGBM), deployed with Neon Postgres, Render, live dashboard, model cards, and pytest.</p>
+            <div class="project-tags"><span>ESP32 / IoT</span><span>FastAPI</span><span>LightGBM</span><span>Neon Postgres</span></div>
+          </div>
+          <div class="project-footer project-footer-dual">
+            <a href="https://aquasense-ai.stratifyxglobal.com" target="_blank" rel="noopener" class="project-action-link project-live-link"><span>Live Dashboard</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://github.com/nafilridin18/AquaSense" target="_blank" rel="noopener" class="project-action-link"><span>GitHub</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+
+        <!-- 3. OmniCalc -->
+        <article class="project-card tilt-card pop-appear" data-category="systems">
+          <div class="project-badge">Compiler Design • 2026</div>
+          <div class="project-main">
+            <div class="project-org">Daffodil International University</div>
+            <h3 class="project-title">OmniCalc (Compiler Desktop Suite)</h3>
+            <p class="project-description">Multi-domain computational desktop suite built on custom compiler theory using Flex &amp; Bison for Context-Free Grammars, operator precedence, and dynamic ASTs, bridging a high-speed C execution engine to an HTML/JS GUI via Python pywebview.</p>
+            <div class="project-tags"><span>C Engine</span><span>Flex &amp; Bison</span><span>Compiler AST</span><span>pywebview</span></div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/nafilridin18/OmniCalc" target="_blank" rel="noopener" class="project-action-link"><span>View Repository</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+
+        <!-- 4. Curve Fitting -->
+        <article class="project-card tilt-card pop-appear" data-category="systems">
+          <div class="project-badge">Numerical Analysis • 2026</div>
+          <div class="project-main">
+            <div class="project-org">Daffodil International University</div>
+            <h3 class="project-title">Curve Fitting &amp; Predictive Modeling Web App</h3>
+            <p class="project-description">Numerical analysis web app implementing Least Squares Normal Equations from scratch without external fitting functions, supporting non-linear linearization (Exponential, Power, Logarithmic), polynomial regression, Plotly residual diagnostics, and R²/RMSE evaluation.</p>
+            <div class="project-tags"><span>Python</span><span>Streamlit</span><span>Plotly</span><span>Regression</span></div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/nafilridin18/curve_fitting" target="_blank" rel="noopener" class="project-action-link"><span>View Repository</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+
+        <!-- 5. Newslens -->
         <article class="project-card tilt-card pop-appear" data-category="web">
           <div class="project-badge">News &amp; Media • 2026</div>
           <div class="project-main">
@@ -669,8 +624,8 @@
           </div>
         </article>
 
-        <!-- Tender Document Package Builder -->
-        <article class="project-card tilt-card pop-appear" data-category="systems">
+        <!-- 6. Tender Document Package Builder -->
+        <article class="project-card tilt-card pop-appear" data-category="web">
           <div class="project-badge">AI Dev Fest Contest • 2026</div>
           <div class="project-main">
             <div class="project-org">DIU CPC • Vibe Coding Competition</div>
@@ -683,7 +638,7 @@
           </div>
         </article>
 
-        <!-- Shuvrota -->
+        <!-- 7. Shuvrota -->
         <article class="project-card tilt-card pop-appear" data-category="web">
           <div class="project-badge">Retail Platform • 2026</div>
           <div class="project-main">
@@ -697,7 +652,7 @@
           </div>
         </article>
 
-        <!-- Minibook -->
+        <!-- 8. Minibook -->
         <article class="project-card tilt-card pop-appear" data-category="web">
           <div class="project-badge">Full-Stack • 2026</div>
           <div class="project-main">
@@ -711,7 +666,7 @@
           </div>
         </article>
 
-        <!-- Asthetica -->
+        <!-- 9. Asthetica -->
         <article class="project-card tilt-card pop-appear" data-category="web">
           <div class="project-badge">E-Commerce • 2026</div>
           <div class="project-main">
@@ -725,7 +680,7 @@
           </div>
         </article>
 
-        <!-- Ride Share App -->
+        <!-- 10. Ride Share App -->
         <article class="project-card tilt-card pop-appear" data-category="systems">
           <div class="project-badge">Application • 2025</div>
           <div class="project-main">
@@ -737,7 +692,7 @@
           <div class="project-footer"><span class="project-note">Academic Project</span></div>
         </article>
 
-        <!-- 4-Bit Binary Lock -->
+        <!-- 11. 4-Bit Binary Lock -->
         <article class="project-card tilt-card pop-appear" data-category="hardware">
           <div class="project-badge">Digital Logic • 2026</div>
           <div class="project-main">
@@ -749,7 +704,7 @@
           <div class="project-footer"><span class="project-note">Hardware Lab</span></div>
         </article>
 
-        <!-- Battery Charger -->
+        <!-- 12. Battery Charger -->
         <article class="project-card tilt-card pop-appear" data-category="hardware">
           <div class="project-badge">Power Electronics • 2025</div>
           <div class="project-main">
@@ -761,7 +716,7 @@
           <div class="project-footer"><span class="project-note">Circuit Lab</span></div>
         </article>
 
-        <!-- Rain Detection Device -->
+        <!-- 13. Rain Detection Device -->
         <article class="project-card tilt-card pop-appear" data-category="hardware">
           <div class="project-badge">Automation &amp; Sensors • 2024</div>
           <div class="project-main">
@@ -773,7 +728,7 @@
           <div class="project-footer"><span class="project-note">Electronics Project</span></div>
         </article>
 
-        <!-- Hydraulic Pump -->
+        <!-- 14. Hydraulic Pump -->
         <article class="project-card tilt-card pop-appear" data-category="hardware">
           <div class="project-badge">Fluid Mechanics • 2023</div>
           <div class="project-main">
@@ -788,7 +743,7 @@
     </section>
 
     <!-- ==================================================================
-         EXPERIENCE SECTION (Editorial Career Log)
+         5. WORK EXPERIENCE
          ================================================================== -->
     <section id="experience" class="section">
       <div class="section-kicker slide-appear-up">
@@ -801,7 +756,6 @@
       </div>
 
       <div class="career-log-list">
-        <!-- StratifyX.Global -->
         <div class="career-row slide-appear-up">
           <div class="career-period">
             <span>Ongoing</span>
@@ -819,7 +773,6 @@
           </div>
         </div>
 
-        <!-- Private Tutor -->
         <div class="career-row slide-appear-up">
           <div class="career-period">
             <span>Ongoing</span>
@@ -836,7 +789,6 @@
           </div>
         </div>
 
-        <!-- CodeAlpha -->
         <div class="career-row slide-appear-up">
           <div class="career-period"><span>Oct 2026</span></div>
           <div class="career-body">
@@ -850,7 +802,6 @@
           </div>
         </div>
 
-        <!-- Soniya's Boutique -->
         <div class="career-row slide-appear-up">
           <div class="career-period"><span>2020 – 2022</span></div>
           <div class="career-body">
@@ -867,7 +818,7 @@
     </section>
 
     <!-- ==================================================================
-         SKILLS & TECH ARSENAL
+         6. SKILLS (Technical Arsenal + Language Proficiency)
          ================================================================== -->
     <section id="skills" class="section">
       <div class="section-kicker slide-appear-up">
@@ -879,7 +830,6 @@
         <h2 class="sec-title"><span class="text-gradient">Technical</span> <em>skills</em></h2>
       </div>
 
-      <!-- Interactive Skill Filter Tabs & Search Bar -->
       <div class="skills-controls slide-appear-up stagger-1">
         <div class="skill-filters" id="skillFilters" role="tablist">
           <button class="skill-filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">All Domains</button>
@@ -912,10 +862,10 @@
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-javascript"></use></svg> JavaScript (ES6+)</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-html5"></use></svg> HTML5 &amp; CSS3</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-fastapi"></use></svg> FastAPI</span>
-            <span class="skill-pill">🔗 REST APIs</span>
+            <span class="skill-pill">REST APIs</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-database"></use></svg> Full-Stack Architecture</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-streamlit"></use></svg> Streamlit</span>
-            <span class="skill-pill">🎨 UI/UX Design</span>
+            <span class="skill-pill">UI/UX Design</span>
           </div>
         </div>
 
@@ -929,13 +879,13 @@
           </div>
           <div class="pill-group">
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-ml"></use></svg> ML Fundamentals (NumPy, Pandas, Scikit-Learn/PyTorch)</span>
-            <span class="skill-pill">🗣️ NLP Evaluation Basics</span>
-            <span class="skill-pill">📊 Data Structures</span>
-            <span class="skill-pill">⚡ Algorithms</span>
-            <span class="skill-pill">🧱 OOP</span>
+            <span class="skill-pill">NLP Evaluation Basics</span>
+            <span class="skill-pill">Data Structures</span>
+            <span class="skill-pill">Algorithms</span>
+            <span class="skill-pill">OOP</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-mysql"></use></svg> MySQL &amp; ACID Transactions</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-compiler"></use></svg> Compiler Theory (Flex &amp; Bison)</span>
-            <span class="skill-pill">🔍 Bangla Fuzzy Matching</span>
+            <span class="skill-pill">Bangla Fuzzy Matching</span>
           </div>
         </div>
 
@@ -951,10 +901,10 @@
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-esp32"></use></svg> ESP32 / IoT</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-circuit"></use></svg> Circuit Design</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-circuit"></use></svg> Digital Logic &amp; Sequential Circuits</span>
-            <span class="skill-pill">📐 PCB Design</span>
-            <span class="skill-pill">📡 Sensor Integration</span>
-            <span class="skill-pill">💡 Electronic Components (Diode, Zener, Transistor, Cap, Resistor, LED)</span>
-            <span class="skill-pill">🕹️ Basic Microcontroller Programming</span>
+            <span class="skill-pill">PCB Design</span>
+            <span class="skill-pill">Sensor Integration</span>
+            <span class="skill-pill">Electronic Components (Diode, Zener, Transistor, Cap, Resistor, LED)</span>
+            <span class="skill-pill">Basic Microcontroller Programming</span>
           </div>
         </div>
 
@@ -971,260 +921,202 @@
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-git"></use></svg> Git</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-github"></use></svg> GitHub</span>
             <span class="skill-pill"><svg class="pill-logo"><use href="#logo-jupyter"></use></svg> Jupyter Notebook</span>
-            <span class="skill-pill">✍️ Technical Writing &amp; Docs</span>
-            <span class="skill-pill">👔 HR Basics &amp; Leadership</span>
-            <span class="skill-pill">🎙️ Negotiation &amp; Communication</span>
-            <span class="skill-pill">📄 MS Office &amp; Adobe</span>
+            <span class="skill-pill">Technical Writing &amp; Docs</span>
+            <span class="skill-pill">HR Basics &amp; Leadership</span>
+            <span class="skill-pill">Negotiation &amp; Communication</span>
+            <span class="skill-pill">MS Office &amp; Adobe</span>
           </div>
+        </div>
+      </div>
+
+      <!-- Language Proficiency Sub-Block -->
+      <div class="lang-subblock">
+        <div class="section-kicker slide-appear-up" style="margin-top:3rem;">
+          <span class="kicker-eyebrow">i18n.locales</span>
+          <span class="kicker-rule"></span>
+          <span class="kicker-count">03 languages</span>
+        </div>
+        <div class="lang-rings-grid">
+          <article class="lang-ring-card tilt-card pop-appear" data-percent="100">
+            <div class="lang-ring-wrap">
+              <svg class="lang-ring-svg" viewBox="0 0 120 120">
+                <circle class="ring-track" cx="60" cy="60" r="50"></circle>
+                <circle class="ring-fill" cx="60" cy="60" r="50"></circle>
+              </svg>
+              <div class="lang-ring-center"><span class="lang-pct-num">0</span><span>%</span></div>
+            </div>
+            <div class="lang-ring-info">
+              <span class="lang-level-badge">Native</span>
+              <h3>Bangla</h3>
+              <p class="lang-native-greet">আসসালামু আলাইকুম</p>
+              <p class="lang-ring-desc">Mother tongue — complete fluency across speaking, reading, writing &amp; Bangla NLP research.</p>
+            </div>
+          </article>
+
+          <article class="lang-ring-card tilt-card pop-appear stagger-1" data-percent="85">
+            <div class="lang-ring-wrap">
+              <svg class="lang-ring-svg" viewBox="0 0 120 120">
+                <circle class="ring-track" cx="60" cy="60" r="50"></circle>
+                <circle class="ring-fill" cx="60" cy="60" r="50"></circle>
+              </svg>
+              <div class="lang-ring-center"><span class="lang-pct-num">0</span><span>%</span></div>
+            </div>
+            <div class="lang-ring-info">
+              <span class="lang-level-badge">IELTS 6.5 / 9.0</span>
+              <h3>English</h3>
+              <p class="lang-native-greet">Hello</p>
+              <p class="lang-ring-desc">Professional working proficiency — British Council IELTS Band 6.5 (2024), technical writing &amp; presentations.</p>
+            </div>
+          </article>
+
+          <article class="lang-ring-card tilt-card pop-appear stagger-2" data-percent="55">
+            <div class="lang-ring-wrap">
+              <svg class="lang-ring-svg" viewBox="0 0 120 120">
+                <circle class="ring-track" cx="60" cy="60" r="50"></circle>
+                <circle class="ring-fill" cx="60" cy="60" r="50"></circle>
+              </svg>
+              <div class="lang-ring-center"><span class="lang-pct-num">0</span><span>%</span></div>
+            </div>
+            <div class="lang-ring-info">
+              <span class="lang-level-badge">Conversational</span>
+              <h3>Hindi</h3>
+              <p class="lang-native-greet">नमस्ते</p>
+              <p class="lang-ring-desc">Comfortable conversational comprehension and spoken communication.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ==================================================================
-         INTERACTIVE LANGUAGE PROFICIENCY RINGS (i18n.locales)
+         7. LEADERSHIP & CO-CURRICULAR ACTIVITIES
          ================================================================== -->
-    <section id="languages" class="section">
+    <section id="leadership" class="section">
       <div class="section-kicker slide-appear-up">
-        <span class="kicker-eyebrow">i18n.locales</span>
+        <span class="kicker-eyebrow">leadership.org</span>
         <span class="kicker-rule"></span>
-        <span class="kicker-count">03 languages</span>
+        <span class="kicker-count">05 roles</span>
       </div>
       <div class="section-header-editorial slide-appear-up">
-        <h2 class="sec-title"><span class="text-gradient">Language</span> <em>proficiency</em></h2>
+        <h2 class="sec-title"><span class="text-gradient">Leadership</span> <em>&amp; activities</em></h2>
       </div>
 
-      <div class="lang-rings-grid">
-        <article class="lang-ring-card tilt-card pop-appear" data-percent="100">
-          <div class="lang-ring-wrap">
-            <svg class="lang-ring-svg" viewBox="0 0 120 120">
-              <circle class="ring-track" cx="60" cy="60" r="50"></circle>
-              <circle class="ring-fill" cx="60" cy="60" r="50"></circle>
-            </svg>
-            <div class="lang-ring-center"><span class="lang-pct-num">0</span><span>%</span></div>
+      <div class="leadership-grid">
+        <div class="activity-item tilt-card pop-appear">
+          <div class="act-icon-wrap"><span class="act-icon">🎯</span></div>
+          <div class="act-body">
+            <div class="act-head"><div class="act-title-group"><span class="act-title">Executive Member (CPC)</span><span class="act-category-pill">Club Executive</span></div><span class="act-year">2026</span></div>
+            <div class="act-org">Competitive Programming Club, Daffodil International University</div>
+            <p>Collaborated with the executive panel to plan and execute programming contests and technical workshops for 1,000+ club members; led sub-committees for event logistics and live competition operations.</p>
           </div>
-          <div class="lang-ring-info">
-            <span class="lang-level-badge">Native</span>
-            <h3>Bangla</h3>
-            <p class="lang-native-greet">আসসালামু আলাইকুম</p>
-            <p class="lang-ring-desc">Mother tongue — complete fluency across speaking, reading, writing &amp; Bangla NLP research.</p>
-          </div>
-        </article>
+        </div>
 
-        <article class="lang-ring-card tilt-card pop-appear stagger-1" data-percent="85">
-          <div class="lang-ring-wrap">
-            <svg class="lang-ring-svg" viewBox="0 0 120 120">
-              <circle class="ring-track" cx="60" cy="60" r="50"></circle>
-              <circle class="ring-fill" cx="60" cy="60" r="50"></circle>
-            </svg>
-            <div class="lang-ring-center"><span class="lang-pct-num">0</span><span>%</span></div>
+        <div class="activity-item tilt-card pop-appear stagger-1">
+          <div class="act-icon-wrap"><span class="act-icon">🚀</span></div>
+          <div class="act-body">
+            <div class="act-head"><div class="act-title-group"><span class="act-title">Volunteer Executive — Unlock The Algorithm &amp; Take Off</span><span class="act-category-pill">Contest Ops</span></div><span class="act-year">2026</span></div>
+            <div class="act-org">Competitive Programming Club (CPC), DIU</div>
+            <p>Volunteered in an executive capacity for flagship DIU programming contests, coordinating live event logistics and problem-solving under time constraints.</p>
           </div>
-          <div class="lang-ring-info">
-            <span class="lang-level-badge">IELTS 6.5 / 9.0</span>
-            <h3>English</h3>
-            <p class="lang-native-greet">Hello</p>
-            <p class="lang-ring-desc">Professional working proficiency — British Council IELTS Band 6.5 (2024), technical writing &amp; presentations.</p>
-          </div>
-        </article>
+        </div>
 
-        <article class="lang-ring-card tilt-card pop-appear stagger-2" data-percent="55">
-          <div class="lang-ring-wrap">
-            <svg class="lang-ring-svg" viewBox="0 0 120 120">
-              <circle class="ring-track" cx="60" cy="60" r="50"></circle>
-              <circle class="ring-fill" cx="60" cy="60" r="50"></circle>
-            </svg>
-            <div class="lang-ring-center"><span class="lang-pct-num">0</span><span>%</span></div>
+        <div class="activity-item tilt-card pop-appear stagger-2">
+          <div class="act-icon-wrap"><span class="act-icon">🎪</span></div>
+          <div class="act-body">
+            <div class="act-head"><div class="act-title-group"><span class="act-title">Event Volunteer — Job Utshob</span><span class="act-category-pill">Logistics</span></div><span class="act-year">2025</span></div>
+            <div class="act-org">Daffodil International University</div>
+            <p>Assisted in managing transportation systems and travel arrangements for participants and guests alongside the central event management team.</p>
           </div>
-          <div class="lang-ring-info">
-            <span class="lang-level-badge">Conversational</span>
-            <h3>Hindi</h3>
-            <p class="lang-native-greet">नमस्ते</p>
-            <p class="lang-ring-desc">Comfortable conversational comprehension and spoken communication.</p>
+        </div>
+
+        <div class="activity-item tilt-card pop-appear stagger-3">
+          <div class="act-icon-wrap"><span class="act-icon">📊</span></div>
+          <div class="act-body">
+            <div class="act-head"><div class="act-title-group"><span class="act-title">General Member (ID: DS978)</span><span class="act-category-pill">Data &amp; ML</span></div><span class="act-year">2023</span></div>
+            <div class="act-org">Data Science Club, Daffodil International University</div>
+            <p>Participated in workshops and discussions on data analysis and machine learning, helping organize club events and collaborative coding sessions.</p>
           </div>
-        </article>
+        </div>
+
+        <div class="activity-item tilt-card pop-appear stagger-4">
+          <div class="act-icon-wrap"><span class="act-icon">🔬</span></div>
+          <div class="act-body">
+            <div class="act-head"><div class="act-title-group"><span class="act-title">Executive Member — Science Club</span><span class="act-category-pill">Academic Club</span></div><span class="act-year">2018 – 2023</span></div>
+            <div class="act-org">Birshrestha Noor Mohammed Public College (BNMPC)</div>
+            <p>Organized science events, workshops, and discussions, mentoring peers in preparing collaborative project presentations.</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- ==================================================================
-         EDUCATION SECTION
+         8. AWARDS & HONORS
          ================================================================== -->
-    <section id="education" class="section">
+    <section id="awards" class="section">
       <div class="section-kicker slide-appear-up">
-        <span class="kicker-eyebrow">education.edu</span>
+        <span class="kicker-eyebrow">honors.json</span>
         <span class="kicker-rule"></span>
-        <span class="kicker-count">03 degrees</span>
+        <span class="kicker-count">05 awards</span>
       </div>
       <div class="section-header-editorial slide-appear-up">
-        <h2 class="sec-title"><span class="text-gradient">Academic</span> <em>background</em></h2>
+        <h2 class="sec-title"><span class="text-gradient">Honors</span> <em>&amp; awards</em></h2>
       </div>
 
-      <div class="edu-grid">
-        <div class="edu-card highlighted-edu tilt-card pop-appear stagger-1">
-          <div class="edu-top-row">
-            <span class="edu-badge">Undergraduate</span>
-            <span class="edu-duration">2024 – Present</span>
-          </div>
-          <h3 class="edu-degree">Bachelor of Science (BSc) in Computer Science &amp; Engineering</h3>
-          <p class="edu-institution">Daffodil International University</p>
-          <div class="edu-grade-pill">
-            <span class="grade-label">CGPA:</span>
-            <span class="grade-number">3.73</span>
-            <span class="grade-context">(6th Sem. Avg: 3.735)</span>
-          </div>
-          <p class="edu-sub">Student ID: 242-15-705 • Full-Stack, Machine Learning, Bangla NLP &amp; IoT Systems.</p>
-        </div>
-
-        <div class="edu-card tilt-card pop-appear stagger-2">
-          <div class="edu-top-row">
-            <span class="edu-badge">Higher Secondary</span>
-            <span class="edu-duration">2023</span>
-          </div>
-          <h3 class="edu-degree">Higher Secondary Certificate (HSC)</h3>
-          <p class="edu-institution">Birshrestha Noor Mohammed Public College</p>
-          <div class="edu-grade-pill">
-            <span class="grade-label">Result:</span>
-            <span class="grade-number">GPA 5.00 / 5.00</span>
-          </div>
-          <p class="edu-sub">Completed with a background in Science securing highest distinction.</p>
-        </div>
-
-        <div class="edu-card tilt-card pop-appear stagger-3">
-          <div class="edu-top-row">
-            <span class="edu-badge">Secondary School</span>
-            <span class="edu-duration">2021</span>
-          </div>
-          <h3 class="edu-degree">Secondary School Certificate (SSC)</h3>
-          <p class="edu-institution">Birshrestha Noor Mohammed Public College</p>
-          <div class="edu-grade-pill">
-            <span class="grade-label">Result:</span>
-            <span class="grade-number">GPA 5.00 / 5.00</span>
-          </div>
-          <p class="edu-sub">Completed with a background in Science securing highest distinction.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================================
-         CO-CURRICULAR & AWARDS SECTION
-         ================================================================== -->
-    <section id="co-curricular" class="section">
-      <div class="section-kicker slide-appear-up">
-        <span class="kicker-eyebrow">badges.json</span>
-        <span class="kicker-rule"></span>
-        <span class="kicker-count">10 accolades</span>
-      </div>
-      <div class="section-header-editorial slide-appear-up">
-        <h2 class="sec-title"><span class="text-gradient">Leadership</span> <em>&amp; awards</em></h2>
-      </div>
-
-      <div class="activity-filters" role="tablist" aria-label="Filter Co-Curricular Activities &amp; Awards">
-        <button class="act-filter-btn active" data-act-filter="all" role="tab" aria-selected="true"><span class="tab-icon">🌟</span><span>All</span><span class="filter-count">10</span></button>
-        <button class="act-filter-btn" data-act-filter="leadership" role="tab" aria-selected="false"><span class="tab-icon">🤝</span><span>Leadership</span><span class="filter-count">3</span></button>
-        <button class="act-filter-btn" data-act-filter="awards" role="tab" aria-selected="false"><span class="tab-icon">🏆</span><span>Awards</span><span class="filter-count">5</span></button>
-        <button class="act-filter-btn" data-act-filter="volunteering" role="tab" aria-selected="false"><span class="tab-icon">⚡</span><span>Volunteering</span><span class="filter-count">2</span></button>
-      </div>
-
-      <div class="activities-awards-grid" id="activitiesAwardsGrid">
-        <div class="dual-column-card act-column-card" id="activitiesColumnCard">
-          <h3 class="sub-header-title"><span class="sub-title-icon">🤝</span> Co-Curricular Leadership</h3>
-          <div class="activity-items">
-            <div class="activity-item" data-category="leadership">
-              <div class="act-icon-wrap"><span class="act-icon">🎯</span></div>
-              <div class="act-body">
-                <div class="act-head"><div class="act-title-group"><span class="act-title">Executive Member (CPC)</span><span class="act-category-pill">Club Executive</span></div><span class="act-year">2026</span></div>
-                <div class="act-org">Competitive Programming Club, DIU</div>
-                <p>Planned and executed programming contests &amp; technical workshops for 1,000+ club members; led event logistics sub-committees.</p>
-              </div>
-            </div>
-            <div class="activity-item" data-category="volunteering">
-              <div class="act-icon-wrap"><span class="act-icon">🚀</span></div>
-              <div class="act-body">
-                <div class="act-head"><div class="act-title-group"><span class="act-title">Volunteer Executive</span><span class="act-category-pill">Contests</span></div><span class="act-year">2026</span></div>
-                <div class="act-org">Unlock The Algorithm &amp; Take Off (DIU CPC)</div>
-                <p>Coordinated live competition logistics and participant support under time constraints.</p>
-              </div>
-            </div>
-            <div class="activity-item" data-category="volunteering">
-              <div class="act-icon-wrap"><span class="act-icon">🎪</span></div>
-              <div class="act-body">
-                <div class="act-head"><div class="act-title-group"><span class="act-title">Event Volunteer</span><span class="act-category-pill">Logistics</span></div><span class="act-year">2025</span></div>
-                <div class="act-org">Job Utshob 2025, DIU</div>
-                <p>Assisted in managing transportation and travel logistics for guests and participants.</p>
-              </div>
-            </div>
-            <div class="activity-item" data-category="leadership">
-              <div class="act-icon-wrap"><span class="act-icon">📊</span></div>
-              <div class="act-body">
-                <div class="act-head"><div class="act-title-group"><span class="act-title">General Member (DS978)</span><span class="act-category-pill">Data &amp; ML</span></div><span class="act-year">2023</span></div>
-                <div class="act-org">Data Science Club, DIU</div>
-                <p>Participated in ML/data workshops, club events, and collaborative coding projects.</p>
-              </div>
-            </div>
-            <div class="activity-item" data-category="leadership">
-              <div class="act-icon-wrap"><span class="act-icon">🔬</span></div>
-              <div class="act-body">
-                <div class="act-head"><div class="act-title-group"><span class="act-title">Executive Member</span><span class="act-category-pill">Science Club</span></div><span class="act-year">2018 – 2023</span></div>
-                <div class="act-org">Birshrestha Noor Mohammed Public College</div>
-                <p>Organized science events and mentored peers in project presentations.</p>
-              </div>
-            </div>
+      <div class="awards-grid-standalone">
+        <div class="award-box featured-award tilt-card pop-appear">
+          <div class="award-badge-icon">🏅</div>
+          <div class="award-body">
+            <div class="award-head-row"><span class="award-year">2026</span><span class="award-rank-pill">4th Place • SQAT Summit</span></div>
+            <h4 class="award-title">4th Place, SQAT Summit 2026 Project Showcasing</h4>
+            <div class="award-org">Department of Software Engineering, Daffodil International University</div>
+            <p>Secured 4th place with <strong>RelieFX</strong> (AI-Assisted Smart Flood Relief Distribution &amp; Quality Assurance System) as part of StratifyX Global.</p>
           </div>
         </div>
 
-        <div class="dual-column-card award-column-card" id="awardsColumnCard">
-          <h3 class="sub-header-title"><span class="sub-title-icon">🏆</span> Honors &amp; Awards</h3>
-          <div class="awards-stack">
-            <div class="award-box featured-award" data-category="awards">
-              <div class="award-badge-icon">🏅</div>
-              <div class="award-body">
-                <div class="award-head-row"><span class="award-year">2026</span><span class="award-rank-pill">4th Place • SQAT Summit</span></div>
-                <h4 class="award-title">4th Place, SQAT Summit 2026 Project Showcasing</h4>
-                <div class="award-org">Dept. of Software Engineering, DIU</div>
-                <p>Secured 4th place with <strong>RelieFX</strong> representing StratifyX Global.</p>
-              </div>
-            </div>
-            <div class="award-box featured-award" data-category="awards">
-              <div class="award-badge-icon">🔬</div>
-              <div class="award-body">
-                <div class="award-head-row"><span class="award-year">2026</span><span class="award-rank-pill">Finalist • Bangla NLP</span></div>
-                <h4 class="award-title">Finalist, Research Poster Competition 2026</h4>
-                <div class="award-org">Daffodil AI Club / Dept. of CSE, DIU</div>
-                <p>Reached the final round with <em>"Factuality-Aware Bangla News Headline Generation."</em></p>
-              </div>
-            </div>
-            <div class="award-box featured-award" data-category="awards">
-              <div class="award-badge-icon">🏆</div>
-              <div class="award-body">
-                <div class="award-head-row"><span class="award-year">2026</span><span class="award-rank-pill">80th Rank</span></div>
-                <h4 class="award-title">Vibe Coding Competition – AI Dev Fest 2026</h4>
-                <div class="award-org">DIU CPC, Daffodil International University</div>
-                <p>Certificate of Appreciation &amp; 80th rank building the Tender Document Package Builder.</p>
-              </div>
-            </div>
-            <div class="award-box" data-category="awards">
-              <div class="award-badge-icon">🎖️</div>
-              <div class="award-body">
-                <div class="award-head-row"><span class="award-year">2025</span><span class="award-rank-pill">Top 80 / 2,000+</span></div>
-                <h4 class="award-title">Unlock The Algorithm (80th Position)</h4>
-                <div class="award-org">Daffodil International University</div>
-                <p>Placed 80th among 200 finalists shortlisted from 2,000+ preliminary competitors.</p>
-              </div>
-            </div>
-            <div class="award-box" data-category="awards">
-              <div class="award-badge-icon">🥈</div>
-              <div class="award-body">
-                <div class="award-head-row"><span class="award-year">2024</span><span class="award-rank-pill">2nd Position</span></div>
-                <h4 class="award-title">Science Olympiad (Runner-Up)</h4>
-                <div class="award-org">Saint Joseph</div>
-                <p>Secured 2nd position in inter-college competitive scientific problem solving.</p>
-              </div>
-            </div>
+        <div class="award-box featured-award tilt-card pop-appear stagger-1">
+          <div class="award-badge-icon">🔬</div>
+          <div class="award-body">
+            <div class="award-head-row"><span class="award-year">2026</span><span class="award-rank-pill">Finalist • Bangla NLP</span></div>
+            <h4 class="award-title">Finalist, Research Poster Competition 2026</h4>
+            <div class="award-org">Daffodil AI Club / Department of CSE, Daffodil International University</div>
+            <p>Reached the final round with the research poster on <em>"Factuality-Aware Bangla News Headline Generation."</em></p>
+          </div>
+        </div>
+
+        <div class="award-box featured-award tilt-card pop-appear stagger-2">
+          <div class="award-badge-icon">🏆</div>
+          <div class="award-body">
+            <div class="award-head-row"><span class="award-year">2026</span><span class="award-rank-pill">80th Rank</span></div>
+            <h4 class="award-title">Vibe Coding Competition – AI Dev Fest 2026</h4>
+            <div class="award-org">DIU Computer Programming Club (DIU CPC), DIU</div>
+            <p>Received a Certificate of Appreciation and achieved 80th rank building the Tender Document Package Builder under contest time limits.</p>
+          </div>
+        </div>
+
+        <div class="award-box tilt-card pop-appear stagger-3">
+          <div class="award-badge-icon">🎖️</div>
+          <div class="award-body">
+            <div class="award-head-row"><span class="award-year">2025</span><span class="award-rank-pill">Top 80 / 2,000+</span></div>
+            <h4 class="award-title">Unlock The Algorithm (80th Position)</h4>
+            <div class="award-org">Daffodil International University</div>
+            <p>Placed 80th among 200 finalists shortlisted from 2,000 students in the preliminary university-wide programming round.</p>
+          </div>
+        </div>
+
+        <div class="award-box tilt-card pop-appear stagger-4">
+          <div class="award-badge-icon">🥈</div>
+          <div class="award-body">
+            <div class="award-head-row"><span class="award-year">2024</span><span class="award-rank-pill">2nd Position</span></div>
+            <h4 class="award-title">Science Olympiad (Runner-Up)</h4>
+            <div class="award-org">Saint Joseph</div>
+            <p>Secured 2nd position at the inter-college Science Olympiad held at Saint Joseph.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==================================================================
-         CERTIFICATIONS SECTION
+         9. CERTIFICATIONS
          ================================================================== -->
     <section id="certifications" class="section">
       <div class="section-kicker slide-appear-up">
@@ -1261,7 +1153,7 @@
     </section>
 
     <!-- ==================================================================
-         LIQUID-GLASS CONTACT SECTION (send.message())
+         10. GET IN TOUCH
          ================================================================== -->
     <section id="contact" class="section">
       <div class="section-kicker slide-appear-up">
@@ -1389,11 +1281,14 @@
       </div>
       <div class="footer-links">
         <a href="#about">About</a>
+        <a href="#education">Academic</a>
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
-        <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank" rel="noopener">Certificates</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#awards">Awards</a>
+        <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
