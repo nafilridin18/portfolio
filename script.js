@@ -870,19 +870,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function createParticles() {
       const isMobile = width < 768;
-      const count = isMobile ? 28 : Math.min(68, Math.max(42, Math.floor((width * height) / 24000)));
+      const count = isMobile ? 26 : Math.min(62, Math.max(40, Math.floor((width * height) / 26000)));
       particles = [];
       for (let i = 0; i < count; i++) {
         const depth = 0.45 + Math.random() * 0.85;
+        const baseVx = (Math.random() - 0.5) * 0.34 * depth;
+        const baseVy = (Math.random() - 0.5) * 0.34 * depth;
         particles.push({
           x: Math.random() * width,
           y: Math.random() * height,
-          vx: (Math.random() - 0.5) * 0.36 * depth,
-          vy: (Math.random() - 0.5) * 0.36 * depth,
-          radius: (1.2 + Math.random() * 1.9) * depth,
+          vx: baseVx,
+          vy: baseVy,
+          baseVx,
+          baseVy,
+          radius: (1.1 + Math.random() * 1.7) * depth,
           depth,
           phase: Math.random() * Math.PI * 2,
-          accent: Math.random() > 0.72
+          accent: Math.random() > 0.75
         });
       }
     }
@@ -949,21 +953,44 @@ document.addEventListener('DOMContentLoaded', () => {
         const p = particles[i];
 
         if (!prefersReducedMotion) {
-          p.x += p.vx;
-          p.y += p.vy - scrollVelocity * 0.14 * p.depth;
-
-          // Subtle gravitational pull toward cursor
+          // Graceful fluid flow-around near cursor (gentle curve & glide away — never clumps!)
           if (pointer.active) {
-            const dx = pointer.x - p.x;
-            const dy = pointer.y - p.y;
+            const dx = p.x - pointer.x;
+            const dy = p.y - pointer.y;
             const distSq = dx * dx + dy * dy;
-            if (distSq < pointerDist * pointerDist && distSq > 16) {
+            if (distSq < pointerDist * pointerDist && distSq > 1) {
               const dist = Math.sqrt(distSq);
-              const force = (1 - dist / pointerDist) * 0.018;
-              p.x += dx * force;
-              p.y += dy * force;
+              const nx = dx / dist;
+              const ny = dy / dist;
+              const falloff = 1 - dist / pointerDist;
+
+              // Tangential swirl so particles glide gracefully around the cursor like air currents
+              const swirl = falloff * 0.11;
+              p.vx += (-ny * swirl);
+              p.vy += (nx * swirl);
+
+              // Soft radial push inside inner comfort zone so particles never gather or pile up
+              if (dist < pointerDist * 0.72) {
+                const push = (1 - dist / (pointerDist * 0.72)) * 0.24;
+                p.vx += nx * push;
+                p.vy += ny * push;
+              }
             }
           }
+
+          // Smoothly relax velocity back toward natural ambient drift so particles always keep flowing
+          p.vx += (p.baseVx - p.vx) * 0.035;
+          p.vy += (p.baseVy - p.vy) * 0.035;
+
+          // Cap speed so motion stays silky and refined
+          const speed = Math.hypot(p.vx, p.vy);
+          if (speed > 2.2) {
+            p.vx = (p.vx / speed) * 2.2;
+            p.vy = (p.vy / speed) * 2.2;
+          }
+
+          p.x += p.vx;
+          p.y += p.vy - scrollVelocity * 0.14 * p.depth;
 
           // Wrap around viewport edges cleanly
           if (p.x < -20) p.x = width + 20;
