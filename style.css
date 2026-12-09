@@ -4977,12 +4977,10 @@ a.channel-val:hover {
   transition: opacity 1.1s ease 0.85s, transform 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.85s;
 }
 
-/* Rising Transparent Cutout Portrait: emerges cleanly from bottom over giant name */
+/* Rising Transparent Cutout Portrait: definite inset:0 height so % always scales cleanly */
 .hero-portrait {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: 0;
   z-index: 2;
   display: flex;
   justify-content: center;
@@ -5007,7 +5005,9 @@ a.channel-val:hover {
 .hero-cutout-img {
   position: relative;
   z-index: 1;
-  height: clamp(320px, 70%, 585px);
+  height: 82%;
+  max-height: 600px;
+  min-height: 320px;
   width: auto;
   max-width: 90%;
   object-fit: contain;
@@ -5310,13 +5310,14 @@ html.hero-anim .hero:not(.is-play) .hero-corner {
 
   .hero-portrait {
     position: relative;
-    bottom: auto;
+    inset: auto;
     margin-top: 0.35rem;
     width: 100%;
   }
 
   .hero-cutout-img {
-    height: clamp(280px, 52svh, 390px);
+    height: clamp(270px, 50svh, 380px);
+    min-height: 0;
     max-width: 84vw;
   }
 
