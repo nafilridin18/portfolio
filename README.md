@@ -45,7 +45,7 @@
 <td width="56%" valign="top">
 
 ### 🧑‍💻 Engineering Profile
-Third-year **Computer Science & Engineering** student (`ID: 242-15-705`) at **Daffodil International University** with a **3.73 CGPA** across 6 semesters (6th sem. avg: **3.735**).
+Third-year **Computer Science & Engineering** student (currently in **7th Semester**, `ID: 242-15-705`) at **Daffodil International University** with a **3.73 CGPA** across 6 completed semesters (6th sem. avg: **3.735**).
 
 I bridge **full-stack web engineering** and **organizational leadership** with hands-on systems in **Machine Learning, Bangla NLP, and ESP32 IoT**:
 - 🏅 Built **RelieFX**, an AI-assisted flood relief system (**4th Place, SQAT Summit 2026**)
