@@ -5300,6 +5300,160 @@ html.hero-anim .hero:not(.is-play) .hero-corner {
   }
 }
 
+/* ==========================================================================
+   3D WEBGL + GLSL CANVAS & STORYTELLING CHAPTER RAIL
+   ========================================================================== */
+.bg-webgl-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+}
+
+.bg-webgl-canvas.ready {
+  opacity: 1;
+}
+
+/* Dim 2D network canvas subtly when 3D WebGL is active so both blend harmoniously */
+body.webgl-active .bg-dynamic-canvas {
+  opacity: 0.48;
+}
+
+/* Floating Storytelling Chapter Rail */
+.story-rail {
+  position: fixed;
+  right: 1.35rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.62rem;
+  padding: 0.9rem 0.45rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.story-rail-progress {
+  position: absolute;
+  top: 16px;
+  bottom: 44px;
+  left: 50%;
+  width: 1.5px;
+  transform: translateX(-50%);
+  background: var(--border-subtle);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.story-rail-progress span {
+  display: block;
+  width: 100%;
+  height: 0%;
+  background: linear-gradient(180deg, var(--peach), var(--peach-light));
+  box-shadow: 0 0 8px var(--peach-glow);
+  transition: height 0.14s ease-out;
+}
+
+.story-dot {
+  position: relative;
+  z-index: 1;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--border-hover);
+  background: var(--bg-base);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background 0.28s ease, height 0.28s ease, box-shadow 0.28s ease;
+}
+
+.story-dot:hover {
+  transform: scale(1.45);
+  background: var(--peach-light);
+  border-color: var(--peach);
+}
+
+.story-dot.active {
+  height: 20px;
+  border-radius: var(--radius-pill);
+  background: var(--peach);
+  border-color: var(--peach);
+  box-shadow: 0 0 12px var(--peach-glow);
+}
+
+.story-dot::before {
+  content: attr(data-chapter) " · " attr(data-label);
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hover);
+  color: var(--text-main);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.story-dot:hover::before {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+.story-hud {
+  margin-top: 0.25rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.08rem;
+  pointer-events: none;
+}
+
+.story-hud-num {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--peach);
+}
+
+.story-hud-label {
+  display: none;
+}
+
+/* Subtle 3D Scroll-Depth Chapter Entrance */
+.section {
+  transform-style: preserve-3d;
+}
+
+.hero-cutout-img {
+  will-change: transform;
+}
+
+@media (max-width: 1200px) {
+  .story-rail {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.01ms !important;

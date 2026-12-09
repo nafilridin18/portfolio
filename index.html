@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -150,10 +150,31 @@
     </symbol>
   </svg>
 
-  <!-- Dynamic Interactive Background System -->
+  <!-- Dynamic Interactive 3D WebGL + GLSL Background System -->
+  <canvas id="bgWebGLCanvas" class="bg-webgl-canvas" aria-hidden="true"></canvas>
   <canvas id="bgDynamicCanvas" class="bg-dynamic-canvas" aria-hidden="true"></canvas>
   <div class="bg-cursor-glow" id="bgCursorGlow" aria-hidden="true"></div>
   <div class="bg-mesh-grid" aria-hidden="true"></div>
+
+  <!-- Storytelling Chapter Navigation Rail (Desktop) -->
+  <aside class="story-rail" id="storyRail" aria-label="Portfolio Story Chapters">
+    <div class="story-rail-progress"><span id="storyRailFill"></span></div>
+    <button class="story-dot active" data-target="#top" data-chapter="00" data-label="Intro" aria-label="Chapter 00: Intro"></button>
+    <button class="story-dot" data-target="#about" data-chapter="01" data-label="The Origin" aria-label="Chapter 01: The Origin"></button>
+    <button class="story-dot" data-target="#education" data-chapter="02" data-label="Foundation" aria-label="Chapter 02: Foundation"></button>
+    <button class="story-dot" data-target="#research" data-chapter="03" data-label="Inquiry" aria-label="Chapter 03: Inquiry"></button>
+    <button class="story-dot" data-target="#projects" data-chapter="04" data-label="The Craft" aria-label="Chapter 04: The Craft"></button>
+    <button class="story-dot" data-target="#experience" data-chapter="05" data-label="Experience" aria-label="Chapter 05: Experience"></button>
+    <button class="story-dot" data-target="#skills" data-chapter="06" data-label="Arsenal" aria-label="Chapter 06: Arsenal"></button>
+    <button class="story-dot" data-target="#leadership" data-chapter="07" data-label="Community" aria-label="Chapter 07: Community"></button>
+    <button class="story-dot" data-target="#awards" data-chapter="08" data-label="Milestones" aria-label="Chapter 08: Milestones"></button>
+    <button class="story-dot" data-target="#certifications" data-chapter="09" data-label="Credentials" aria-label="Chapter 09: Credentials"></button>
+    <button class="story-dot" data-target="#contact" data-chapter="10" data-label="Next Chapter" aria-label="Chapter 10: Next Chapter"></button>
+    <div class="story-hud" id="storyHud">
+      <span class="story-hud-num" id="storyHudNum">00</span>
+      <span class="story-hud-label" id="storyHudLabel">Intro</span>
+    </div>
+  </aside>
 
   <!-- Ambient Glow Blobs -->
   <div class="glow-bg glow-peach" aria-hidden="true"></div>
@@ -1298,6 +1319,8 @@
     </div>
   </footer>
 
-  <script src="script.js?v=6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+  <script src="script.js?v=7" defer></script>
+  <script src="webgl-story.js?v=7" defer></script>
 </body>
 </html>
