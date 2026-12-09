@@ -12,7 +12,7 @@
   <a href="https://nafilridin18.github.io/portfolio/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Site-e07a5f?style=for-the-badge&logoColor=white" alt="Live Portfolio" />
   </a>
-  <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank">
+  <a href="https://drive.google.com/drive/folders/12HffdqHBWT79N7mWGYnCVafn86gad06m" target="_blank">
     <img src="https://img.shields.io/badge/📜_Certificates-Google_Drive-8c5a41?style=for-the-badge&logoColor=white" alt="Verified Certificates" />
   </a>
   <a href="https://www.linkedin.com/in/nafil-ardul-ridin-5853912a7/" target="_blank">
@@ -274,7 +274,7 @@ I bridge **full-stack web engineering** and **organizational leadership** with h
 </details>
 
 <p align="center">
-  <a href="https://drive.google.com/drive/folders/1D_Qk6MNR-UPgzf0SCq3Oa6IwGc7MtbDS?usp=drive_link" target="_blank">
+  <a href="https://drive.google.com/drive/folders/12HffdqHBWT79N7mWGYnCVafn86gad06m" target="_blank">
     <img src="https://img.shields.io/badge/📁_Open_Complete_Verified_Certificates_Drive-34A853?style=for-the-badge&logo=googledrive&logoColor=white" alt="Certificates Drive" />
   </a>
 </p>
