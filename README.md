@@ -208,7 +208,7 @@ I bridge **full-stack web engineering** and **organizational leadership** with h
 
 | Project | Stack / Domain | Key Highlight | Link |
 | :--- | :--- | :--- | :---: |
-| **📰 Newslens** *(2026)* | `PHP` `MySQL` `CMS` | Normalized news publishing platform with multi-tiered categories & reporter permissions | [Repo](https://github.com/nafilridin18/Project-NewsLens) |
+| **📰 Newslens** *(2026)* | `PHP` `MySQL` `CMS` | Normalized news publishing platform with multi-tiered categories & reporter permissions | [Live](https://newslensbd.com/) · [Repo](https://github.com/nafilridin18/Project-NewsLens) |
 | **📑 Tender Document Package Builder** *(2026)* | `Frontend` `PDF Gen` | Built under strict time limits at **AI Dev Fest 2026 Vibe Coding Contest** (80th Rank) | [Post](https://lnkd.in/gi-FRFm5) |
 | **🛒 Shuvrota E-Commerce** *(2026)* | `PHP` `MySQL` `AJAX` | ACID-compliant real-time stock deduction & AJAX live search (*StratifyX.Global*) | [Repo](https://github.com/nafilridin18/Shuvrota-e-commerce) |
 | **📱 Minibook Social Platform** *(2026)* | `JS` `MySQL` `Full-Stack` | Async likes/comments, friend networks & multimedia feeds (*CodeAlpha Intern*) | [Repo](https://github.com/nafilridin18/CodeAlpha_Social-Media-Platform-minibook) |
