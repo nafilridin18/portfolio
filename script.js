@@ -851,20 +851,20 @@ document.addEventListener('DOMContentLoaded', () => {
       const isLight = htmlRoot.getAttribute('data-theme') === 'light';
       return isLight
         ? {
-            node: [220, 38, 38],
-            nodeAccent: [202, 138, 4],
-            line: [82, 82, 91],
-            pulse: [220, 38, 38],
+            node: [217, 111, 78],
+            nodeAccent: [163, 106, 79],
+            line: [217, 111, 78],
+            pulse: [186, 84, 52],
             nodeAlpha: 0.42,
-            lineAlpha: 0.14
+            lineAlpha: 0.16
           }
         : {
-            node: [239, 68, 68],
-            nodeAccent: [250, 204, 21],
-            line: [161, 161, 170],
-            pulse: [250, 204, 21],
-            nodeAlpha: 0.56,
-            lineAlpha: 0.16
+            node: [245, 169, 127],
+            nodeAccent: [255, 213, 194],
+            line: [245, 169, 127],
+            pulse: [255, 213, 194],
+            nodeAlpha: 0.55,
+            lineAlpha: 0.18
           };
     }
 

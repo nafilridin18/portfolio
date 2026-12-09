@@ -23,108 +23,110 @@
 }
 
 /* ==========================================================================
-   DARK THEME (Default) — Grey, Black, White, Red & Yellow Test Palette
+   DARK THEME (Default)
    ========================================================================== */
 [data-theme="dark"] {
-  --bg-base: #09090b;
-  --bg-surface: rgba(20, 20, 24, 0.78);
-  --bg-surface-elevated: rgba(30, 30, 36, 0.92);
-  --bg-surface-hover: rgba(44, 44, 52, 0.96);
-  --bg-input: rgba(18, 18, 22, 0.88);
+  --bg-base: #0c0a09;
+  --bg-surface: rgba(24, 19, 17, 0.75);
+  --bg-surface-elevated: rgba(36, 28, 24, 0.9);
+  --bg-surface-hover: rgba(50, 39, 33, 0.95);
+  --bg-input: rgba(24, 19, 17, 0.85);
 
-  --border: rgba(255, 255, 255, 0.11);
-  --border-subtle: rgba(255, 255, 255, 0.06);
-  --border-focus: #ef4444;
-  --border-hover: rgba(239, 68, 68, 0.45);
+  --border: rgba(245, 169, 127, 0.15);
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-focus: #f5a97f;
+  --border-hover: rgba(245, 169, 127, 0.38);
 
-  --peach: #ef4444;
-  --peach-light: #facc15;
-  --peach-glow: rgba(239, 68, 68, 0.24);
-  --peach-deep: #dc2626;
+  --peach: #f5a97f;
+  --peach-light: #ffd5c2;
+  --peach-glow: rgba(245, 169, 127, 0.25);
+  --peach-deep: #e07a5f;
 
-  --brown-light: #eab308;
-  --brown-mid: #52525b;
-  --brown-deep: #18181b;
+  --brown-light: #ad7355;
+  --brown-mid: #68412e;
+  --brown-deep: #2c1a11;
 
-  --text-main: #f8f9fa;
-  --text-muted: #a8adb8;
-  --text-subtle: #717684;
+  --text-main: #fcfbf9;
+  --text-muted: #c9bea9;
+  --text-subtle: #8a7c6f;
 
-  --navbar-bg: rgba(9, 9, 11, 0.84);
-  --navbar-scrolled-bg: rgba(9, 9, 11, 0.95);
-  --card-spotlight-color: rgba(239, 68, 68, 0.08);
-  --card-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.72);
-  --card-hover-shadow: 0 24px 44px -14px rgba(239, 68, 68, 0.18);
+  --navbar-bg: rgba(12, 10, 9, 0.82);
+  --navbar-scrolled-bg: rgba(12, 10, 9, 0.94);
+  --card-spotlight-color: rgba(245, 169, 127, 0.08);
+  --card-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.65);
+  --card-hover-shadow: 0 24px 44px -14px rgba(245, 169, 127, 0.14);
 
-  --blob-1: rgba(239, 68, 68, 0.15);
-  --blob-2: rgba(82, 82, 91, 0.28);
-  --blob-3: rgba(250, 204, 21, 0.10);
+  --blob-1: rgba(245, 169, 127, 0.18);
+  --blob-2: rgba(140, 75, 45, 0.28);
+  --blob-3: rgba(224, 122, 95, 0.12);
 
   --code-bg: rgba(255, 255, 255, 0.05);
 
-  --avatar-side-beam-from: rgba(239, 68, 68, 0.22);
-  --avatar-side-beam-mid: rgba(250, 204, 21, 0.10);
-  --avatar-side-beam-fade: rgba(239, 68, 68, 0.03);
-  --avatar-spotlight-core: rgba(250, 204, 21, 0.18);
-  --avatar-spotlight-rim: rgba(239, 68, 68, 0.08);
-  --avatar-rim-glow: rgba(239, 68, 68, 0.26);
-  --avatar-outer-beam-color: rgba(239, 68, 68, 0.24);
-  --avatar-outer-beam-soft: rgba(250, 204, 21, 0.08);
-  --avatar-outer-glow-color: rgba(239, 68, 68, 0.26);
-  --avatar-outer-glow-soft: rgba(250, 204, 21, 0.07);
+  /* Avatar Side Dim Light Tokens (Dark Mode) - Soft & Refined Dim Ambient */
+  --avatar-side-beam-from: rgba(245, 169, 127, 0.22);
+  --avatar-side-beam-mid: rgba(245, 169, 127, 0.10);
+  --avatar-side-beam-fade: rgba(224, 122, 95, 0.03);
+  --avatar-spotlight-core: rgba(255, 213, 194, 0.20);
+  --avatar-spotlight-rim: rgba(245, 169, 127, 0.08);
+  --avatar-rim-glow: rgba(245, 169, 127, 0.25);
+  --avatar-outer-beam-color: rgba(245, 169, 127, 0.24);
+  --avatar-outer-beam-soft: rgba(224, 122, 95, 0.08);
+  --avatar-outer-glow-color: rgba(245, 169, 127, 0.28);
+  --avatar-outer-glow-soft: rgba(245, 169, 127, 0.07);
   --avatar-blend: normal;
 }
 
 /* ==========================================================================
-   LIGHT THEME — Gallery White, Cool Grey, Jet Black, Red & Gold Yellow
+   LIGHT THEME
    ========================================================================== */
 [data-theme="light"] {
-  --bg-base: #f4f4f6;
-  --bg-surface: rgba(255, 255, 255, 0.92);
+  --bg-base: #faf6f0;
+  --bg-surface: rgba(255, 255, 255, 0.9);
   --bg-surface-elevated: #ffffff;
-  --bg-surface-hover: #ebedf2;
+  --bg-surface-hover: #f5ece4;
   --bg-input: #ffffff;
 
-  --border: rgba(24, 24, 27, 0.12);
-  --border-subtle: rgba(24, 24, 27, 0.07);
-  --border-focus: #dc2626;
-  --border-hover: rgba(220, 38, 38, 0.45);
+  --border: rgba(163, 106, 79, 0.18);
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-focus: #d96f4e;
+  --border-hover: rgba(217, 111, 78, 0.45);
 
-  --peach: #dc2626;
-  --peach-light: #ca8a04;
-  --peach-glow: rgba(220, 38, 38, 0.16);
-  --peach-deep: #b91c1c;
+  --peach: #d96f4e;
+  --peach-light: #fde8df;
+  --peach-glow: rgba(217, 111, 78, 0.2);
+  --peach-deep: #ba5434;
 
-  --brown-light: #d97706;
-  --brown-mid: #3f3f46;
-  --brown-deep: #09090b;
+  --brown-light: #834f36;
+  --brown-mid: #4a2818;
+  --brown-deep: #23120a;
 
-  --text-main: #111114;
-  --text-muted: #4b505c;
-  --text-subtle: #717684;
+  --text-main: #1d1511;
+  --text-muted: #56473d;
+  --text-subtle: #837267;
 
-  --navbar-bg: rgba(244, 244, 246, 0.88);
-  --navbar-scrolled-bg: rgba(244, 244, 246, 0.96);
-  --card-spotlight-color: rgba(220, 38, 38, 0.06);
-  --card-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.09);
-  --card-hover-shadow: 0 20px 40px -12px rgba(220, 38, 38, 0.16);
+  --navbar-bg: rgba(250, 246, 240, 0.88);
+  --navbar-scrolled-bg: rgba(250, 246, 240, 0.95);
+  --card-spotlight-color: rgba(217, 111, 78, 0.07);
+  --card-shadow: 0 12px 32px -10px rgba(110, 65, 40, 0.1);
+  --card-hover-shadow: 0 20px 40px -12px rgba(217, 111, 78, 0.18);
 
-  --blob-1: rgba(239, 68, 68, 0.14);
-  --blob-2: rgba(161, 161, 170, 0.25);
-  --blob-3: rgba(250, 204, 21, 0.18);
+  --blob-1: rgba(245, 185, 155, 0.45);
+  --blob-2: rgba(215, 160, 130, 0.35);
+  --blob-3: rgba(250, 215, 195, 0.5);
 
   --code-bg: rgba(0, 0, 0, 0.04);
 
-  --avatar-side-beam-from: rgba(220, 38, 38, 0.24);
-  --avatar-side-beam-mid: rgba(234, 179, 8, 0.14);
-  --avatar-side-beam-fade: rgba(220, 38, 38, 0.04);
-  --avatar-spotlight-core: rgba(220, 38, 38, 0.2);
-  --avatar-spotlight-rim: rgba(234, 179, 8, 0.12);
-  --avatar-rim-glow: rgba(220, 38, 38, 0.38);
-  --avatar-outer-beam-color: rgba(220, 38, 38, 0.32);
-  --avatar-outer-beam-soft: rgba(234, 179, 8, 0.14);
-  --avatar-outer-glow-color: rgba(220, 38, 38, 0.36);
-  --avatar-outer-glow-soft: rgba(234, 179, 8, 0.12);
+  /* Avatar Side Dim Light Tokens (Light Mode) */
+  --avatar-side-beam-from: rgba(217, 111, 78, 0.32);
+  --avatar-side-beam-mid: rgba(245, 169, 127, 0.16);
+  --avatar-side-beam-fade: rgba(217, 111, 78, 0.04);
+  --avatar-spotlight-core: rgba(217, 111, 78, 0.25);
+  --avatar-spotlight-rim: rgba(245, 185, 155, 0.12);
+  --avatar-rim-glow: rgba(217, 111, 78, 0.45);
+  --avatar-outer-beam-color: rgba(217, 111, 78, 0.42);
+  --avatar-outer-beam-soft: rgba(245, 185, 155, 0.16);
+  --avatar-outer-glow-color: rgba(217, 111, 78, 0.52);
+  --avatar-outer-glow-soft: rgba(217, 111, 78, 0.15);
   --avatar-blend: soft-light;
 }
 
@@ -195,8 +197,8 @@ img {
   transform: translate3d(-999px, -999px, 0);
   background: radial-gradient(
     circle,
-    rgba(239, 68, 68, 0.14) 0%,
-    rgba(250, 204, 21, 0.06) 35%,
+    rgba(245, 169, 127, 0.16) 0%,
+    rgba(224, 122, 95, 0.07) 35%,
     transparent 70%
   );
   filter: blur(42px);
@@ -212,8 +214,8 @@ img {
 [data-theme="light"] .bg-cursor-glow {
   background: radial-gradient(
     circle,
-    rgba(220, 38, 38, 0.11) 0%,
-    rgba(250, 204, 21, 0.07) 38%,
+    rgba(217, 111, 78, 0.15) 0%,
+    rgba(245, 185, 155, 0.08) 38%,
     transparent 70%
   );
 }
@@ -224,8 +226,8 @@ img {
   pointer-events: none;
   z-index: 0;
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(to right, rgba(245, 169, 127, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 169, 127, 0.035) 1px, transparent 1px);
   background-size: 64px 64px;
   mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, black 15%, transparent 82%);
   -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, black 15%, transparent 82%);
@@ -235,8 +237,8 @@ img {
 
 [data-theme="light"] .bg-mesh-grid {
   background-image:
-    linear-gradient(to right, rgba(24, 24, 27, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(24, 24, 27, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(163, 106, 79, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(163, 106, 79, 0.05) 1px, transparent 1px);
   opacity: 0.55;
 }
 
@@ -287,7 +289,7 @@ img {
 .glow-ember {
   width: 380px;
   height: 380px;
-  background: radial-gradient(circle, rgba(250, 204, 21, 0.12), rgba(239, 68, 68, 0.04) 70%);
+  background: radial-gradient(circle, rgba(245, 169, 127, 0.16), rgba(224, 122, 95, 0.04) 70%);
   top: 22%;
   left: 38%;
   animation: ambientFloat4 24s ease-in-out infinite alternate;
@@ -4138,7 +4140,7 @@ a.channel-val:hover {
   overflow: hidden;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  background: linear-gradient(90deg, rgba(239, 68, 68, 0.12), rgba(250, 204, 21, 0.06), rgba(239, 68, 68, 0.12));
+  background: linear-gradient(90deg, rgba(104, 65, 46, 0.22), rgba(245, 169, 127, 0.08), rgba(104, 65, 46, 0.22));
   padding: 0.95rem 0;
   margin: 1rem 0 2rem;
   backdrop-filter: blur(10px);
@@ -4873,14 +4875,14 @@ a.channel-val:hover {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(44% 38% at 50% 82%, rgba(239, 68, 68, 0.16), transparent 72%),
-    radial-gradient(65% 52% at 50% 100%, rgba(250, 204, 21, 0.09), transparent 74%);
+    radial-gradient(44% 38% at 50% 82%, rgba(245, 169, 127, 0.2), transparent 72%),
+    radial-gradient(65% 52% at 50% 100%, rgba(104, 65, 46, 0.26), transparent 74%);
 }
 
 [data-theme="light"] .hero-stage-bg {
   background:
-    radial-gradient(44% 38% at 50% 82%, rgba(220, 38, 38, 0.10), transparent 72%),
-    radial-gradient(65% 52% at 50% 100%, rgba(250, 204, 21, 0.10), transparent 74%);
+    radial-gradient(44% 38% at 50% 82%, rgba(217, 111, 78, 0.18), transparent 72%),
+    radial-gradient(65% 52% at 50% 100%, rgba(163, 106, 79, 0.14), transparent 74%);
 }
 
 .hero-title {
@@ -4913,21 +4915,21 @@ a.channel-val:hover {
   letter-spacing: -0.045em;
   text-transform: uppercase;
   padding: 0.04em 0.06em;
-  background: linear-gradient(to bottom, #ffffff 15%, #e4e4e7 60%, #71717a 100%);
+  background: linear-gradient(to bottom, var(--text-main) 12%, var(--peach-light) 58%, var(--peach-deep) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: transparent;
-  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.35));
   user-select: none;
 }
 
 [data-theme="light"] .hero-name {
-  background: linear-gradient(to bottom, #09090b 12%, #27272a 58%, #dc2626 100%);
+  background: linear-gradient(to bottom, var(--brown-deep) 10%, var(--brown-mid) 56%, var(--peach) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.12));
+  filter: drop-shadow(0 12px 24px rgba(110, 65, 40, 0.16));
 }
 
 .hero-meta {
@@ -4993,7 +4995,7 @@ a.channel-val:hover {
   width: clamp(320px, 38vw, 560px);
   height: clamp(320px, 54svh, 540px);
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 52%, rgba(239, 68, 68, 0.22), rgba(250, 204, 21, 0.08) 48%, transparent 72%);
+  background: radial-gradient(circle at 50% 52%, rgba(245, 169, 127, 0.28), rgba(224, 122, 95, 0.1) 48%, transparent 72%);
   filter: blur(42px);
   z-index: 0;
   pointer-events: none;
@@ -5116,7 +5118,7 @@ html.hero-anim .hero:not(.is-play) .hero-corner {
   position: absolute;
   inset: 8% -4% 4%;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(239, 68, 68, 0.22), rgba(250, 204, 21, 0.08) 48%, transparent 72%);
+  background: radial-gradient(closest-side, rgba(245, 169, 127, 0.28), transparent 72%);
   filter: blur(26px);
   z-index: 0;
   pointer-events: none;
