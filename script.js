@@ -911,7 +911,15 @@ document.addEventListener('DOMContentLoaded', () => {
       resizeTimer = setTimeout(resizeCanvas, 160);
     }, { passive: true });
 
+    const isFineMouseDevice = () =>
+      window.innerWidth > 768 && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
     window.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse' || !isFineMouseDevice()) {
+        pointer.active = false;
+        if (bgCursorGlow) bgCursorGlow.classList.remove('active');
+        return;
+      }
       pointer.x = e.clientX;
       pointer.y = e.clientY;
       pointer.active = true;
