@@ -870,12 +870,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function createParticles() {
       const isMobile = width < 768;
-      const count = isMobile ? 26 : Math.min(62, Math.max(40, Math.floor((width * height) / 26000)));
+      const count = isMobile ? 36 : Math.min(62, Math.max(40, Math.floor((width * height) / 26000)));
+      const speedScale = isMobile ? 0.72 : 0.42;
       particles = [];
       for (let i = 0; i < count; i++) {
-        const depth = 0.45 + Math.random() * 0.85;
-        const baseVx = (Math.random() - 0.5) * 0.34 * depth;
-        const baseVy = (Math.random() - 0.5) * 0.34 * depth;
+        const depth = 0.55 + Math.random() * 0.75;
+        const angle = Math.random() * Math.PI * 2;
+        const mag = (0.35 + Math.random() * 0.65) * speedScale * depth;
+        const baseVx = Math.cos(angle) * mag;
+        const baseVy = Math.sin(angle) * mag;
         particles.push({
           x: Math.random() * width,
           y: Math.random() * height,
@@ -883,15 +886,16 @@ document.addEventListener('DOMContentLoaded', () => {
           vy: baseVy,
           baseVx,
           baseVy,
-          radius: (1.1 + Math.random() * 1.7) * depth,
+          radius: (isMobile ? 1.35 : 1.15) + Math.random() * 1.55 * depth,
           depth,
           phase: Math.random() * Math.PI * 2,
-          accent: Math.random() > 0.75
+          accent: Math.random() > 0.72
         });
       }
     }
 
-    function resizeCanvas() {
+    function resizeCanvas(forceRebuild = false) {
+      const prevWidth = width;
       width = window.innerWidth;
       height = window.innerHeight;
       dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -900,15 +904,18 @@ document.addEventListener('DOMContentLoaded', () => {
       bgCanvas.style.width = `${width}px`;
       bgCanvas.style.height = `${height}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      createParticles();
+      // Avoid resetting particles when mobile browser URL bar hides/shows on scroll
+      if (forceRebuild || particles.length === 0 || Math.abs(width - prevWidth) > 30) {
+        createParticles();
+      }
     }
 
-    resizeCanvas();
+    resizeCanvas(true);
 
     let resizeTimer;
     window.addEventListener('resize', () => {
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(resizeCanvas, 160);
+      resizeTimer = setTimeout(() => resizeCanvas(false), 160);
     }, { passive: true });
 
     const isFineMouseDevice = () =>
@@ -943,11 +950,13 @@ document.addEventListener('DOMContentLoaded', () => {
     function drawFrame(time) {
       ctx.clearRect(0, 0, width, height);
       const colors = getThemeColors();
-      const connectionDist = width < 768 ? 115 : 155;
+      const isMobileView = width <= 768 || !isFineMouseDevice();
+      const connectionDist = isMobileView ? 132 : 155;
       const pointerDist = 190;
+      const usePointerEffect = pointer.active && !isMobileView;
 
-      // Smooth cursor aura glow tracking
-      if (bgCursorGlow && pointer.active && width > 768) {
+      // Smooth cursor aura glow tracking (desktop mouse only)
+      if (bgCursorGlow && usePointerEffect) {
         glowPos.x += (pointer.x - glowPos.x) * 0.09;
         glowPos.y += (pointer.y - glowPos.y) * 0.09;
         bgCursorGlow.style.transform = `translate3d(${(glowPos.x - 280).toFixed(1)}px, ${(glowPos.y - 280).toFixed(1)}px, 0)`;
@@ -960,52 +969,54 @@ document.addEventListener('DOMContentLoaded', () => {
       for (let i = 0; i < particles.length; i++) {
         const p = particles[i];
 
-        if (!prefersReducedMotion) {
-          // Graceful fluid flow-around near cursor (gentle curve & glide away — never clumps!)
-          if (pointer.active) {
-            const dx = p.x - pointer.x;
-            const dy = p.y - pointer.y;
-            const distSq = dx * dx + dy * dy;
-            if (distSq < pointerDist * pointerDist && distSq > 1) {
-              const dist = Math.sqrt(distSq);
-              const nx = dx / dist;
-              const ny = dy / dist;
-              const falloff = 1 - dist / pointerDist;
+        // Desktop mouse flow-around interaction ONLY (zero touch/hand interaction on phone)
+        if (usePointerEffect) {
+          const dx = p.x - pointer.x;
+          const dy = p.y - pointer.y;
+          const distSq = dx * dx + dy * dy;
+          if (distSq < pointerDist * pointerDist && distSq > 1) {
+            const dist = Math.sqrt(distSq);
+            const nx = dx / dist;
+            const ny = dy / dist;
+            const falloff = 1 - dist / pointerDist;
 
-              // Tangential swirl so particles glide gracefully around the cursor like air currents
-              const swirl = falloff * 0.11;
-              p.vx += (-ny * swirl);
-              p.vy += (nx * swirl);
+            // Tangential swirl so particles glide gracefully around the cursor like air currents
+            const swirl = falloff * 0.11;
+            p.vx += (-ny * swirl);
+            p.vy += (nx * swirl);
 
-              // Soft radial push inside inner comfort zone so particles never gather or pile up
-              if (dist < pointerDist * 0.72) {
-                const push = (1 - dist / (pointerDist * 0.72)) * 0.24;
-                p.vx += nx * push;
-                p.vy += ny * push;
-              }
+            // Soft radial push inside inner comfort zone so particles never gather or pile up
+            if (dist < pointerDist * 0.72) {
+              const push = (1 - dist / (pointerDist * 0.72)) * 0.24;
+              p.vx += nx * push;
+              p.vy += ny * push;
             }
           }
-
-          // Smoothly relax velocity back toward natural ambient drift so particles always keep flowing
-          p.vx += (p.baseVx - p.vx) * 0.035;
-          p.vy += (p.baseVy - p.vy) * 0.035;
-
-          // Cap speed so motion stays silky and refined
-          const speed = Math.hypot(p.vx, p.vy);
-          if (speed > 2.2) {
-            p.vx = (p.vx / speed) * 2.2;
-            p.vy = (p.vy / speed) * 2.2;
-          }
-
-          p.x += p.vx;
-          p.y += p.vy - scrollVelocity * 0.14 * p.depth;
-
-          // Wrap around viewport edges cleanly
-          if (p.x < -20) p.x = width + 20;
-          if (p.x > width + 20) p.x = -20;
-          if (p.y < -20) p.y = height + 20;
-          if (p.y > height + 20) p.y = -20;
         }
+
+        // Smoothly relax velocity back toward natural ambient drift so particles always keep flowing
+        p.vx += (p.baseVx - p.vx) * 0.035;
+        p.vy += (p.baseVy - p.vy) * 0.035;
+
+        // Cap speed so motion stays silky and refined
+        const speed = Math.hypot(p.vx, p.vy);
+        if (speed > 2.2) {
+          p.vx = (p.vx / speed) * 2.2;
+          p.vy = (p.vy / speed) * 2.2;
+        }
+
+        // Gentle autonomous organic wave drift so phone view stays visibly alive & fluid
+        const waveX = Math.sin(time * 0.0007 + p.phase) * 0.12;
+        const waveY = Math.cos(time * 0.0006 + p.phase) * 0.12;
+
+        p.x += p.vx + waveX;
+        p.y += p.vy + waveY - (isMobileView ? 0 : scrollVelocity * 0.14 * p.depth);
+
+        // Wrap around viewport edges cleanly
+        if (p.x < -20) p.x = width + 20;
+        if (p.x > width + 20) p.x = -20;
+        if (p.y < -20) p.y = height + 20;
+        if (p.y > height + 20) p.y = -20;
 
         // Draw connections to neighboring nodes
         for (let j = i + 1; j < particles.length; j++) {
@@ -1015,10 +1026,10 @@ document.addEventListener('DOMContentLoaded', () => {
           const dist = Math.hypot(dx, dy);
 
           if (dist < connectionDist) {
-            let alpha = (1 - dist / connectionDist) * colors.lineAlpha;
+            let alpha = (1 - dist / connectionDist) * (isMobileView ? colors.lineAlpha * 1.25 : colors.lineAlpha);
 
-            // Boost line luminosity near cursor
-            if (pointer.active) {
+            // Boost line luminosity near cursor (desktop mouse only)
+            if (usePointerEffect) {
               const midX = (p.x + q.x) * 0.5;
               const midY = (p.y + q.y) * 0.5;
               const mDist = Math.hypot(pointer.x - midX, pointer.y - midY);
@@ -1035,14 +1046,14 @@ document.addEventListener('DOMContentLoaded', () => {
             ctx.stroke();
 
             // Occasionally spawn a traveling neural signal pulse along a connection
-            if (!prefersReducedMotion && pulses.length < 7 && Math.random() < 0.00045) {
+            if (pulses.length < 7 && Math.random() < 0.00055) {
               pulses.push({ from: p, to: q, t: 0, speed: 0.012 + Math.random() * 0.015 });
             }
           }
         }
 
-        // Draw subtle cursor tether lines
-        if (pointer.active && !prefersReducedMotion) {
+        // Draw subtle cursor tether lines (desktop mouse only)
+        if (usePointerEffect) {
           const mdx = pointer.x - p.x;
           const mdy = pointer.y - p.y;
           const mDist = Math.hypot(mdx, mdy);
@@ -1093,24 +1104,20 @@ document.addEventListener('DOMContentLoaded', () => {
         ctx.fill();
       }
 
-      if (!prefersReducedMotion && !document.hidden) {
+      if (!document.hidden) {
         rafId = requestAnimationFrame(drawFrame);
       }
     }
 
-    if (prefersReducedMotion) {
-      drawFrame(0);
-    } else {
-      rafId = requestAnimationFrame(drawFrame);
-      document.addEventListener('visibilitychange', () => {
-        if (document.hidden) {
-          if (rafId) cancelAnimationFrame(rafId);
-          rafId = null;
-        } else if (!rafId) {
-          rafId = requestAnimationFrame(drawFrame);
-        }
-      });
-    }
+    rafId = requestAnimationFrame(drawFrame);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = null;
+      } else if (!rafId) {
+        rafId = requestAnimationFrame(drawFrame);
+      }
+    });
   }
 
   // ---------- 17. Cinematic Hero Choreography (HELLO, WORLD! -> NAFIL ARDUL RIDIN -> Rising Portrait) ----------
