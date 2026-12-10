@@ -5009,7 +5009,9 @@ a.channel-val:hover {
   height: auto;
   z-index: 0;
   pointer-events: none;
+  color: #ffffff;
   opacity: 0.92;
+  transition: color var(--transition-smooth), opacity var(--transition-smooth);
 }
 
 .hero-portrait-design .ring-spin-slow {
@@ -5028,13 +5030,13 @@ a.channel-val:hover {
 }
 
 [data-theme="light"] .hero-portrait-halo {
-  background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.6) 45%, rgba(217, 111, 78, 0.08) 70%, transparent 82%);
+  background: radial-gradient(circle at 50% 50%, rgba(217, 111, 78, 0.16) 0%, rgba(255, 255, 255, 0.7) 44%, rgba(163, 106, 79, 0.08) 70%, transparent 82%);
   filter: blur(26px);
 }
 
 [data-theme="light"] .hero-portrait-design {
-  opacity: 0.85;
-  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.9));
+  color: #834f36;
+  opacity: 0.9;
 }
 
 .hero-cutout-img {
