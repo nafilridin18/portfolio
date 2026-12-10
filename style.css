@@ -4992,14 +4992,49 @@ a.channel-val:hover {
 
 .hero-portrait-halo {
   position: absolute;
-  bottom: 4%;
-  width: clamp(280px, 34%, 460px);
-  height: clamp(280px, 56%, 440px);
+  bottom: 6%;
+  width: clamp(300px, 36%, 480px);
+  height: clamp(300px, 60%, 460px);
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 52%, rgba(245, 169, 127, 0.26), rgba(224, 122, 95, 0.08) 48%, transparent 72%);
-  filter: blur(42px);
+  background: radial-gradient(circle at 50% 50%, rgba(255, 253, 250, 0.22) 0%, rgba(255, 224, 206, 0.14) 36%, rgba(245, 169, 127, 0.06) 62%, transparent 76%);
+  filter: blur(36px);
   z-index: 0;
   pointer-events: none;
+}
+
+.hero-portrait-design {
+  position: absolute;
+  bottom: 4%;
+  width: clamp(310px, 40%, 500px);
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.92;
+}
+
+.hero-portrait-design .ring-spin-slow {
+  transform-origin: 210px 210px;
+  animation: portraitRingSpin 46s linear infinite;
+}
+
+.hero-portrait-design .ring-spin-rev {
+  transform-origin: 210px 210px;
+  animation: portraitRingSpin 62s linear infinite reverse;
+}
+
+@keyframes portraitRingSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+[data-theme="light"] .hero-portrait-halo {
+  background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.6) 45%, rgba(217, 111, 78, 0.08) 70%, transparent 82%);
+  filter: blur(26px);
+}
+
+[data-theme="light"] .hero-portrait-design {
+  opacity: 0.85;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.9));
 }
 
 .hero-cutout-img {

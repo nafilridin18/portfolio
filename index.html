@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
@@ -251,9 +251,34 @@
         </div>
       </div>
 
-      <!-- Rising High-Res Transparent Cutout Portrait -->
+      <!-- Rising High-Res Transparent Cutout Portrait with Luminous White Studio Backdrop -->
       <div class="hero-portrait" id="heroPortrait">
         <div class="hero-portrait-halo" aria-hidden="true"></div>
+        <svg class="hero-portrait-design" viewBox="0 0 420 420" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="studioWhiteGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+              <stop offset="52%" stop-color="#fff5ee" stop-opacity="0.10"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+              <stop offset="50%" stop-color="#ffd5c2" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+            </linearGradient>
+          </defs>
+          <circle cx="210" cy="210" r="196" fill="url(#studioWhiteGlow)"/>
+          <g class="ring-spin-slow">
+            <circle cx="210" cy="210" r="178" stroke="url(#ringStroke)" stroke-width="1" stroke-dasharray="6 9"/>
+            <circle cx="210" cy="32" r="3" fill="#ffffff" fill-opacity="0.72"/>
+            <circle cx="388" cy="210" r="2.2" fill="#ffd5c2" fill-opacity="0.65"/>
+          </g>
+          <g class="ring-spin-rev">
+            <circle cx="210" cy="210" r="142" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+            <path d="M210 56 V74 M210 346 V364 M56 210 H74 M346 210 H364" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+          </g>
+          <circle cx="210" cy="210" r="106" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="2 6"/>
+        </svg>
         <img src="assets/images/hero-cutout.png?v=3" alt="Portrait of Nafil Ardul Ridin" class="hero-cutout-img" id="avatarImg" decoding="async">
       </div>
 
